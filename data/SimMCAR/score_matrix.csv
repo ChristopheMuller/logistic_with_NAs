@@ -34859,3 +34859,603 @@
 "SimMCAR","SimA_rep8_n115000_d5_corr65_NA25","PbP.Reg","50000","TRUE","calibration","2.64144731584592e-05","all"
 "SimMCAR","SimA_rep9_n115000_d5_corr65_NA25","PbP.Reg","50000","FALSE","calibration","0.00115528442348292","all"
 "SimMCAR","SimA_rep9_n115000_d5_corr65_NA25","PbP.Reg","50000","TRUE","calibration","-4.25586630636854e-06","all"
+SimMCAR,"SimA_rep0_n115000_d5_corr65_NA25","PbP.Hybrid",  100,False,"brier", 2.337255e-01,all
+SimMCAR,"SimA_rep0_n115000_d5_corr65_NA25","PbP.Hybrid",  100,"True","brier", 3.986333e-02,all
+SimMCAR,"SimA_rep0_n115000_d5_corr65_NA25","PbP.Hybrid",  100,False,"misclassification", 3.450000e-01,all
+SimMCAR,"SimA_rep0_n115000_d5_corr65_NA25","PbP.Hybrid",  100,"True","misclassification", 4.286667e-02,all
+SimMCAR,"SimA_rep0_n115000_d5_corr65_NA25","PbP.Hybrid",  100,False,mae_bayes, 1.555288e-01,all
+SimMCAR,"SimA_rep0_n115000_d5_corr65_NA25","PbP.Hybrid",  100,"True",mae_bayes, 1.555288e-01,all
+SimMCAR,"SimA_rep0_n115000_d5_corr65_NA25","PbP.Hybrid",  100,False,"calibration", 2.202348e-02,all
+SimMCAR,"SimA_rep0_n115000_d5_corr65_NA25","PbP.Hybrid",  100,"True","calibration", 2.117719e-02,all
+SimMCAR,"SimA_rep0_n115000_d5_corr65_NA25","PbP.Hybrid",  100,False,"running_time_train", 7.000000e-03,all
+SimMCAR,"SimA_rep0_n115000_d5_corr65_NA25","PbP.Hybrid",  100,False,"running_time_pred", 4.000000e-02,all
+SimMCAR,"SimA_rep0_n115000_d5_corr65_NA25","PbP.Hybrid",  500,False,"brier", 2.215180e-01,all
+SimMCAR,"SimA_rep0_n115000_d5_corr65_NA25","PbP.Hybrid",  500,"True","brier", 2.765581e-02,all
+SimMCAR,"SimA_rep0_n115000_d5_corr65_NA25","PbP.Hybrid",  500,False,"misclassification", 3.460667e-01,all
+SimMCAR,"SimA_rep0_n115000_d5_corr65_NA25","PbP.Hybrid",  500,"True","misclassification", 4.393333e-02,all
+SimMCAR,"SimA_rep0_n115000_d5_corr65_NA25","PbP.Hybrid",  500,False,mae_bayes, 1.238061e-01,all
+SimMCAR,"SimA_rep0_n115000_d5_corr65_NA25","PbP.Hybrid",  500,"True",mae_bayes, 1.238061e-01,all
+SimMCAR,"SimA_rep0_n115000_d5_corr65_NA25","PbP.Hybrid",  500,False,"calibration", 6.648419e-03,all
+SimMCAR,"SimA_rep0_n115000_d5_corr65_NA25","PbP.Hybrid",  500,"True","calibration", 5.802131e-03,all
+SimMCAR,"SimA_rep0_n115000_d5_corr65_NA25","PbP.Hybrid",  500,False,"running_time_train", 3.600000e-02,all
+SimMCAR,"SimA_rep0_n115000_d5_corr65_NA25","PbP.Hybrid",  500,False,"running_time_pred", 3.800000e-02,all
+SimMCAR,"SimA_rep0_n115000_d5_corr65_NA25","PbP.Hybrid", 1000,False,"brier", 2.158486e-01,all
+SimMCAR,"SimA_rep0_n115000_d5_corr65_NA25","PbP.Hybrid", 1000,"True","brier", 2.198640e-02,all
+SimMCAR,"SimA_rep0_n115000_d5_corr65_NA25","PbP.Hybrid", 1000,False,"misclassification", 3.299333e-01,all
+SimMCAR,"SimA_rep0_n115000_d5_corr65_NA25","PbP.Hybrid", 1000,"True","misclassification", 2.780000e-02,all
+SimMCAR,"SimA_rep0_n115000_d5_corr65_NA25","PbP.Hybrid", 1000,False,mae_bayes, 1.069803e-01,all
+SimMCAR,"SimA_rep0_n115000_d5_corr65_NA25","PbP.Hybrid", 1000,"True",mae_bayes, 1.069803e-01,all
+SimMCAR,"SimA_rep0_n115000_d5_corr65_NA25","PbP.Hybrid", 1000,False,"calibration", 6.011952e-03,all
+SimMCAR,"SimA_rep0_n115000_d5_corr65_NA25","PbP.Hybrid", 1000,"True","calibration", 5.165664e-03,all
+SimMCAR,"SimA_rep0_n115000_d5_corr65_NA25","PbP.Hybrid", 1000,False,"running_time_train", 2.100000e-02,all
+SimMCAR,"SimA_rep0_n115000_d5_corr65_NA25","PbP.Hybrid", 1000,False,"running_time_pred", 3.900000e-02,all
+SimMCAR,"SimA_rep0_n115000_d5_corr65_NA25","PbP.Hybrid", 5000,False,"brier", 1.979839e-01,all
+SimMCAR,"SimA_rep0_n115000_d5_corr65_NA25","PbP.Hybrid", 5000,"True","brier", 4.121650e-03,all
+SimMCAR,"SimA_rep0_n115000_d5_corr65_NA25","PbP.Hybrid", 5000,False,"misclassification", 3.072000e-01,all
+SimMCAR,"SimA_rep0_n115000_d5_corr65_NA25","PbP.Hybrid", 5000,"True","misclassification", 5.066667e-03,all
+SimMCAR,"SimA_rep0_n115000_d5_corr65_NA25","PbP.Hybrid", 5000,False,mae_bayes, 4.489288e-02,all
+SimMCAR,"SimA_rep0_n115000_d5_corr65_NA25","PbP.Hybrid", 5000,"True",mae_bayes, 4.489288e-02,all
+SimMCAR,"SimA_rep0_n115000_d5_corr65_NA25","PbP.Hybrid", 5000,False,"calibration", 1.136454e-03,all
+SimMCAR,"SimA_rep0_n115000_d5_corr65_NA25","PbP.Hybrid", 5000,"True","calibration", 2.901659e-04,all
+SimMCAR,"SimA_rep0_n115000_d5_corr65_NA25","PbP.Hybrid", 5000,False,"running_time_train", 4.000000e-02,all
+SimMCAR,"SimA_rep0_n115000_d5_corr65_NA25","PbP.Hybrid", 5000,False,"running_time_pred", 3.800000e-02,all
+SimMCAR,"SimA_rep0_n115000_d5_corr65_NA25","PbP.Hybrid",10000,False,"brier", 1.969251e-01,all
+SimMCAR,"SimA_rep0_n115000_d5_corr65_NA25","PbP.Hybrid",10000,"True","brier", 3.062844e-03,all
+SimMCAR,"SimA_rep0_n115000_d5_corr65_NA25","PbP.Hybrid",10000,False,"misclassification", 3.063333e-01,all
+SimMCAR,"SimA_rep0_n115000_d5_corr65_NA25","PbP.Hybrid",10000,"True","misclassification", 4.200000e-03,all
+SimMCAR,"SimA_rep0_n115000_d5_corr65_NA25","PbP.Hybrid",10000,False,mae_bayes, 3.541901e-02,all
+SimMCAR,"SimA_rep0_n115000_d5_corr65_NA25","PbP.Hybrid",10000,"True",mae_bayes, 3.541901e-02,all
+SimMCAR,"SimA_rep0_n115000_d5_corr65_NA25","PbP.Hybrid",10000,False,"calibration", 1.137777e-03,all
+SimMCAR,"SimA_rep0_n115000_d5_corr65_NA25","PbP.Hybrid",10000,"True","calibration", 2.914890e-04,all
+SimMCAR,"SimA_rep0_n115000_d5_corr65_NA25","PbP.Hybrid",10000,False,"running_time_train", 6.500000e-02,all
+SimMCAR,"SimA_rep0_n115000_d5_corr65_NA25","PbP.Hybrid",10000,False,"running_time_pred", 3.800000e-02,all
+SimMCAR,"SimA_rep0_n115000_d5_corr65_NA25","PbP.Hybrid",50000,False,"brier", 1.942442e-01,all
+SimMCAR,"SimA_rep0_n115000_d5_corr65_NA25","PbP.Hybrid",50000,"True","brier", 3.820320e-04,all
+SimMCAR,"SimA_rep0_n115000_d5_corr65_NA25","PbP.Hybrid",50000,False,"misclassification", 3.013333e-01,all
+SimMCAR,"SimA_rep0_n115000_d5_corr65_NA25","PbP.Hybrid",50000,"True","misclassification",-8.000000e-04,all
+SimMCAR,"SimA_rep0_n115000_d5_corr65_NA25","PbP.Hybrid",50000,False,mae_bayes, 1.380304e-02,all
+SimMCAR,"SimA_rep0_n115000_d5_corr65_NA25","PbP.Hybrid",50000,"True",mae_bayes, 1.380304e-02,all
+SimMCAR,"SimA_rep0_n115000_d5_corr65_NA25","PbP.Hybrid",50000,False,"calibration", 1.048106e-03,all
+SimMCAR,"SimA_rep0_n115000_d5_corr65_NA25","PbP.Hybrid",50000,"True","calibration", 2.018187e-04,all
+SimMCAR,"SimA_rep0_n115000_d5_corr65_NA25","PbP.Hybrid",50000,False,"running_time_train", 3.730000e-01,all
+SimMCAR,"SimA_rep0_n115000_d5_corr65_NA25","PbP.Hybrid",50000,False,"running_time_pred", 3.600000e-02,all
+SimMCAR,"SimA_rep1_n115000_d5_corr65_NA25","PbP.Hybrid",  100,False,"brier", 2.331141e-01,all
+SimMCAR,"SimA_rep1_n115000_d5_corr65_NA25","PbP.Hybrid",  100,"True","brier", 3.860699e-02,all
+SimMCAR,"SimA_rep1_n115000_d5_corr65_NA25","PbP.Hybrid",  100,False,"misclassification", 3.416000e-01,all
+SimMCAR,"SimA_rep1_n115000_d5_corr65_NA25","PbP.Hybrid",  100,"True","misclassification", 3.533333e-02,all
+SimMCAR,"SimA_rep1_n115000_d5_corr65_NA25","PbP.Hybrid",  100,False,mae_bayes, 1.568349e-01,all
+SimMCAR,"SimA_rep1_n115000_d5_corr65_NA25","PbP.Hybrid",  100,"True",mae_bayes, 1.568349e-01,all
+SimMCAR,"SimA_rep1_n115000_d5_corr65_NA25","PbP.Hybrid",  100,False,"calibration", 2.203760e-02,all
+SimMCAR,"SimA_rep1_n115000_d5_corr65_NA25","PbP.Hybrid",  100,"True","calibration", 2.111560e-02,all
+SimMCAR,"SimA_rep1_n115000_d5_corr65_NA25","PbP.Hybrid",  100,False,"running_time_train", 4.000000e-03,all
+SimMCAR,"SimA_rep1_n115000_d5_corr65_NA25","PbP.Hybrid",  100,False,"running_time_pred", 3.200000e-02,all
+SimMCAR,"SimA_rep1_n115000_d5_corr65_NA25","PbP.Hybrid",  500,False,"brier", 2.292371e-01,all
+SimMCAR,"SimA_rep1_n115000_d5_corr65_NA25","PbP.Hybrid",  500,"True","brier", 3.472996e-02,all
+SimMCAR,"SimA_rep1_n115000_d5_corr65_NA25","PbP.Hybrid",  500,False,"misclassification", 3.444000e-01,all
+SimMCAR,"SimA_rep1_n115000_d5_corr65_NA25","PbP.Hybrid",  500,"True","misclassification", 3.813333e-02,all
+SimMCAR,"SimA_rep1_n115000_d5_corr65_NA25","PbP.Hybrid",  500,False,mae_bayes, 1.386627e-01,all
+SimMCAR,"SimA_rep1_n115000_d5_corr65_NA25","PbP.Hybrid",  500,"True",mae_bayes, 1.386627e-01,all
+SimMCAR,"SimA_rep1_n115000_d5_corr65_NA25","PbP.Hybrid",  500,False,"calibration", 1.450924e-02,all
+SimMCAR,"SimA_rep1_n115000_d5_corr65_NA25","PbP.Hybrid",  500,"True","calibration", 1.358723e-02,all
+SimMCAR,"SimA_rep1_n115000_d5_corr65_NA25","PbP.Hybrid",  500,False,"running_time_train", 1.400000e-02,all
+SimMCAR,"SimA_rep1_n115000_d5_corr65_NA25","PbP.Hybrid",  500,False,"running_time_pred", 1.060000e-01,all
+SimMCAR,"SimA_rep1_n115000_d5_corr65_NA25","PbP.Hybrid", 1000,False,"brier", 2.179025e-01,all
+SimMCAR,"SimA_rep1_n115000_d5_corr65_NA25","PbP.Hybrid", 1000,"True","brier", 2.339537e-02,all
+SimMCAR,"SimA_rep1_n115000_d5_corr65_NA25","PbP.Hybrid", 1000,False,"misclassification", 3.331333e-01,all
+SimMCAR,"SimA_rep1_n115000_d5_corr65_NA25","PbP.Hybrid", 1000,"True","misclassification", 2.686667e-02,all
+SimMCAR,"SimA_rep1_n115000_d5_corr65_NA25","PbP.Hybrid", 1000,False,mae_bayes, 1.033384e-01,all
+SimMCAR,"SimA_rep1_n115000_d5_corr65_NA25","PbP.Hybrid", 1000,"True",mae_bayes, 1.033384e-01,all
+SimMCAR,"SimA_rep1_n115000_d5_corr65_NA25","PbP.Hybrid", 1000,False,"calibration", 9.530014e-03,all
+SimMCAR,"SimA_rep1_n115000_d5_corr65_NA25","PbP.Hybrid", 1000,"True","calibration", 8.608009e-03,all
+SimMCAR,"SimA_rep1_n115000_d5_corr65_NA25","PbP.Hybrid", 1000,False,"running_time_train", 1.800000e-02,all
+SimMCAR,"SimA_rep1_n115000_d5_corr65_NA25","PbP.Hybrid", 1000,False,"running_time_pred", 3.700000e-02,all
+SimMCAR,"SimA_rep1_n115000_d5_corr65_NA25","PbP.Hybrid", 5000,False,"brier", 1.996215e-01,all
+SimMCAR,"SimA_rep1_n115000_d5_corr65_NA25","PbP.Hybrid", 5000,"True","brier", 5.114368e-03,all
+SimMCAR,"SimA_rep1_n115000_d5_corr65_NA25","PbP.Hybrid", 5000,False,"misclassification", 3.125333e-01,all
+SimMCAR,"SimA_rep1_n115000_d5_corr65_NA25","PbP.Hybrid", 5000,"True","misclassification", 6.266667e-03,all
+SimMCAR,"SimA_rep1_n115000_d5_corr65_NA25","PbP.Hybrid", 5000,False,mae_bayes, 4.908198e-02,all
+SimMCAR,"SimA_rep1_n115000_d5_corr65_NA25","PbP.Hybrid", 5000,"True",mae_bayes, 4.908198e-02,all
+SimMCAR,"SimA_rep1_n115000_d5_corr65_NA25","PbP.Hybrid", 5000,False,"calibration", 1.832506e-03,all
+SimMCAR,"SimA_rep1_n115000_d5_corr65_NA25","PbP.Hybrid", 5000,"True","calibration", 9.105005e-04,all
+SimMCAR,"SimA_rep1_n115000_d5_corr65_NA25","PbP.Hybrid", 5000,False,"running_time_train", 4.300000e-02,all
+SimMCAR,"SimA_rep1_n115000_d5_corr65_NA25","PbP.Hybrid", 5000,False,"running_time_pred", 3.600000e-02,all
+SimMCAR,"SimA_rep1_n115000_d5_corr65_NA25","PbP.Hybrid",10000,False,"brier", 1.971567e-01,all
+SimMCAR,"SimA_rep1_n115000_d5_corr65_NA25","PbP.Hybrid",10000,"True","brier", 2.649543e-03,all
+SimMCAR,"SimA_rep1_n115000_d5_corr65_NA25","PbP.Hybrid",10000,False,"misclassification", 3.104000e-01,all
+SimMCAR,"SimA_rep1_n115000_d5_corr65_NA25","PbP.Hybrid",10000,"True","misclassification", 4.133333e-03,all
+SimMCAR,"SimA_rep1_n115000_d5_corr65_NA25","PbP.Hybrid",10000,False,mae_bayes, 3.511068e-02,all
+SimMCAR,"SimA_rep1_n115000_d5_corr65_NA25","PbP.Hybrid",10000,"True",mae_bayes, 3.511068e-02,all
+SimMCAR,"SimA_rep1_n115000_d5_corr65_NA25","PbP.Hybrid",10000,False,"calibration", 1.110659e-03,all
+SimMCAR,"SimA_rep1_n115000_d5_corr65_NA25","PbP.Hybrid",10000,"True","calibration", 1.886534e-04,all
+SimMCAR,"SimA_rep1_n115000_d5_corr65_NA25","PbP.Hybrid",10000,False,"running_time_train", 5.700000e-02,all
+SimMCAR,"SimA_rep1_n115000_d5_corr65_NA25","PbP.Hybrid",10000,False,"running_time_pred", 4.100000e-02,all
+SimMCAR,"SimA_rep1_n115000_d5_corr65_NA25","PbP.Hybrid",50000,False,"brier", 1.949002e-01,all
+SimMCAR,"SimA_rep1_n115000_d5_corr65_NA25","PbP.Hybrid",50000,"True","brier", 3.930486e-04,all
+SimMCAR,"SimA_rep1_n115000_d5_corr65_NA25","PbP.Hybrid",50000,False,"misclassification", 3.042000e-01,all
+SimMCAR,"SimA_rep1_n115000_d5_corr65_NA25","PbP.Hybrid",50000,"True","misclassification",-2.066667e-03,all
+SimMCAR,"SimA_rep1_n115000_d5_corr65_NA25","PbP.Hybrid",50000,False,mae_bayes, 1.613258e-02,all
+SimMCAR,"SimA_rep1_n115000_d5_corr65_NA25","PbP.Hybrid",50000,"True",mae_bayes, 1.613258e-02,all
+SimMCAR,"SimA_rep1_n115000_d5_corr65_NA25","PbP.Hybrid",50000,False,"calibration", 9.687888e-04,all
+SimMCAR,"SimA_rep1_n115000_d5_corr65_NA25","PbP.Hybrid",50000,"True","calibration", 4.678358e-05,all
+SimMCAR,"SimA_rep1_n115000_d5_corr65_NA25","PbP.Hybrid",50000,False,"running_time_train", 3.090000e-01,all
+SimMCAR,"SimA_rep1_n115000_d5_corr65_NA25","PbP.Hybrid",50000,False,"running_time_pred", 3.600000e-02,all
+SimMCAR,"SimA_rep2_n115000_d5_corr65_NA25","PbP.Hybrid",  100,False,"brier", 2.456516e-01,all
+SimMCAR,"SimA_rep2_n115000_d5_corr65_NA25","PbP.Hybrid",  100,"True","brier", 5.085703e-02,all
+SimMCAR,"SimA_rep2_n115000_d5_corr65_NA25","PbP.Hybrid",  100,False,"misclassification", 3.566000e-01,all
+SimMCAR,"SimA_rep2_n115000_d5_corr65_NA25","PbP.Hybrid",  100,"True","misclassification", 5.146667e-02,all
+SimMCAR,"SimA_rep2_n115000_d5_corr65_NA25","PbP.Hybrid",  100,False,mae_bayes, 1.490664e-01,all
+SimMCAR,"SimA_rep2_n115000_d5_corr65_NA25","PbP.Hybrid",  100,"True",mae_bayes, 1.490664e-01,all
+SimMCAR,"SimA_rep2_n115000_d5_corr65_NA25","PbP.Hybrid",  100,False,"calibration", 2.302321e-02,all
+SimMCAR,"SimA_rep2_n115000_d5_corr65_NA25","PbP.Hybrid",  100,"True","calibration", 2.215344e-02,all
+SimMCAR,"SimA_rep2_n115000_d5_corr65_NA25","PbP.Hybrid",  100,False,"running_time_train", 3.000000e-03,all
+SimMCAR,"SimA_rep2_n115000_d5_corr65_NA25","PbP.Hybrid",  100,False,"running_time_pred", 2.900000e-02,all
+SimMCAR,"SimA_rep2_n115000_d5_corr65_NA25","PbP.Hybrid",  500,False,"brier", 2.207505e-01,all
+SimMCAR,"SimA_rep2_n115000_d5_corr65_NA25","PbP.Hybrid",  500,"True","brier", 2.595594e-02,all
+SimMCAR,"SimA_rep2_n115000_d5_corr65_NA25","PbP.Hybrid",  500,False,"misclassification", 3.284000e-01,all
+SimMCAR,"SimA_rep2_n115000_d5_corr65_NA25","PbP.Hybrid",  500,"True","misclassification", 2.326667e-02,all
+SimMCAR,"SimA_rep2_n115000_d5_corr65_NA25","PbP.Hybrid",  500,False,mae_bayes, 1.131528e-01,all
+SimMCAR,"SimA_rep2_n115000_d5_corr65_NA25","PbP.Hybrid",  500,"True",mae_bayes, 1.131528e-01,all
+SimMCAR,"SimA_rep2_n115000_d5_corr65_NA25","PbP.Hybrid",  500,False,"calibration", 9.656140e-03,all
+SimMCAR,"SimA_rep2_n115000_d5_corr65_NA25","PbP.Hybrid",  500,"True","calibration", 8.786366e-03,all
+SimMCAR,"SimA_rep2_n115000_d5_corr65_NA25","PbP.Hybrid",  500,False,"running_time_train", 1.400000e-02,all
+SimMCAR,"SimA_rep2_n115000_d5_corr65_NA25","PbP.Hybrid",  500,False,"running_time_pred", 3.600000e-02,all
+SimMCAR,"SimA_rep2_n115000_d5_corr65_NA25","PbP.Hybrid", 1000,False,"brier", 2.135058e-01,all
+SimMCAR,"SimA_rep2_n115000_d5_corr65_NA25","PbP.Hybrid", 1000,"True","brier", 1.871130e-02,all
+SimMCAR,"SimA_rep2_n115000_d5_corr65_NA25","PbP.Hybrid", 1000,False,"misclassification", 3.253333e-01,all
+SimMCAR,"SimA_rep2_n115000_d5_corr65_NA25","PbP.Hybrid", 1000,"True","misclassification", 2.020000e-02,all
+SimMCAR,"SimA_rep2_n115000_d5_corr65_NA25","PbP.Hybrid", 1000,False,mae_bayes, 9.589416e-02,all
+SimMCAR,"SimA_rep2_n115000_d5_corr65_NA25","PbP.Hybrid", 1000,"True",mae_bayes, 9.589416e-02,all
+SimMCAR,"SimA_rep2_n115000_d5_corr65_NA25","PbP.Hybrid", 1000,False,"calibration", 6.430079e-03,all
+SimMCAR,"SimA_rep2_n115000_d5_corr65_NA25","PbP.Hybrid", 1000,"True","calibration", 5.560305e-03,all
+SimMCAR,"SimA_rep2_n115000_d5_corr65_NA25","PbP.Hybrid", 1000,False,"running_time_train", 1.800000e-02,all
+SimMCAR,"SimA_rep2_n115000_d5_corr65_NA25","PbP.Hybrid", 1000,False,"running_time_pred", 3.600000e-02,all
+SimMCAR,"SimA_rep2_n115000_d5_corr65_NA25","PbP.Hybrid", 5000,False,"brier", 2.001870e-01,all
+SimMCAR,"SimA_rep2_n115000_d5_corr65_NA25","PbP.Hybrid", 5000,"True","brier", 5.392449e-03,all
+SimMCAR,"SimA_rep2_n115000_d5_corr65_NA25","PbP.Hybrid", 5000,False,"misclassification", 3.110667e-01,all
+SimMCAR,"SimA_rep2_n115000_d5_corr65_NA25","PbP.Hybrid", 5000,"True","misclassification", 5.933333e-03,all
+SimMCAR,"SimA_rep2_n115000_d5_corr65_NA25","PbP.Hybrid", 5000,False,mae_bayes, 4.911892e-02,all
+SimMCAR,"SimA_rep2_n115000_d5_corr65_NA25","PbP.Hybrid", 5000,"True",mae_bayes, 4.911892e-02,all
+SimMCAR,"SimA_rep2_n115000_d5_corr65_NA25","PbP.Hybrid", 5000,False,"calibration", 2.137312e-03,all
+SimMCAR,"SimA_rep2_n115000_d5_corr65_NA25","PbP.Hybrid", 5000,"True","calibration", 1.267538e-03,all
+SimMCAR,"SimA_rep2_n115000_d5_corr65_NA25","PbP.Hybrid", 5000,False,"running_time_train", 3.900000e-02,all
+SimMCAR,"SimA_rep2_n115000_d5_corr65_NA25","PbP.Hybrid", 5000,False,"running_time_pred", 3.600000e-02,all
+SimMCAR,"SimA_rep2_n115000_d5_corr65_NA25","PbP.Hybrid",10000,False,"brier", 1.972208e-01,all
+SimMCAR,"SimA_rep2_n115000_d5_corr65_NA25","PbP.Hybrid",10000,"True","brier", 2.426278e-03,all
+SimMCAR,"SimA_rep2_n115000_d5_corr65_NA25","PbP.Hybrid",10000,False,"misclassification", 3.072000e-01,all
+SimMCAR,"SimA_rep2_n115000_d5_corr65_NA25","PbP.Hybrid",10000,"True","misclassification", 2.066667e-03,all
+SimMCAR,"SimA_rep2_n115000_d5_corr65_NA25","PbP.Hybrid",10000,False,mae_bayes, 3.571944e-02,all
+SimMCAR,"SimA_rep2_n115000_d5_corr65_NA25","PbP.Hybrid",10000,"True",mae_bayes, 3.571944e-02,all
+SimMCAR,"SimA_rep2_n115000_d5_corr65_NA25","PbP.Hybrid",10000,False,"calibration", 1.166017e-03,all
+SimMCAR,"SimA_rep2_n115000_d5_corr65_NA25","PbP.Hybrid",10000,"True","calibration", 2.962432e-04,all
+SimMCAR,"SimA_rep2_n115000_d5_corr65_NA25","PbP.Hybrid",10000,False,"running_time_train", 7.000000e-02,all
+SimMCAR,"SimA_rep2_n115000_d5_corr65_NA25","PbP.Hybrid",10000,False,"running_time_pred", 3.600000e-02,all
+SimMCAR,"SimA_rep2_n115000_d5_corr65_NA25","PbP.Hybrid",50000,False,"brier", 1.952520e-01,all
+SimMCAR,"SimA_rep2_n115000_d5_corr65_NA25","PbP.Hybrid",50000,"True","brier", 4.574621e-04,all
+SimMCAR,"SimA_rep2_n115000_d5_corr65_NA25","PbP.Hybrid",50000,False,"misclassification", 3.036667e-01,all
+SimMCAR,"SimA_rep2_n115000_d5_corr65_NA25","PbP.Hybrid",50000,"True","misclassification",-1.466667e-03,all
+SimMCAR,"SimA_rep2_n115000_d5_corr65_NA25","PbP.Hybrid",50000,False,mae_bayes, 1.538242e-02,all
+SimMCAR,"SimA_rep2_n115000_d5_corr65_NA25","PbP.Hybrid",50000,"True",mae_bayes, 1.538242e-02,all
+SimMCAR,"SimA_rep2_n115000_d5_corr65_NA25","PbP.Hybrid",50000,False,"calibration", 9.580665e-04,all
+SimMCAR,"SimA_rep2_n115000_d5_corr65_NA25","PbP.Hybrid",50000,"True","calibration", 8.829228e-05,all
+SimMCAR,"SimA_rep2_n115000_d5_corr65_NA25","PbP.Hybrid",50000,False,"running_time_train", 3.000000e-01,all
+SimMCAR,"SimA_rep2_n115000_d5_corr65_NA25","PbP.Hybrid",50000,False,"running_time_pred", 3.700000e-02,all
+SimMCAR,"SimA_rep3_n115000_d5_corr65_NA25","PbP.Hybrid",  100,False,"brier", 2.319935e-01,all
+SimMCAR,"SimA_rep3_n115000_d5_corr65_NA25","PbP.Hybrid",  100,"True","brier", 3.855243e-02,all
+SimMCAR,"SimA_rep3_n115000_d5_corr65_NA25","PbP.Hybrid",  100,False,"misclassification", 3.591333e-01,all
+SimMCAR,"SimA_rep3_n115000_d5_corr65_NA25","PbP.Hybrid",  100,"True","misclassification", 5.760000e-02,all
+SimMCAR,"SimA_rep3_n115000_d5_corr65_NA25","PbP.Hybrid",  100,False,mae_bayes, 1.461128e-01,all
+SimMCAR,"SimA_rep3_n115000_d5_corr65_NA25","PbP.Hybrid",  100,"True",mae_bayes, 1.461128e-01,all
+SimMCAR,"SimA_rep3_n115000_d5_corr65_NA25","PbP.Hybrid",  100,False,"calibration", 1.111140e-02,all
+SimMCAR,"SimA_rep3_n115000_d5_corr65_NA25","PbP.Hybrid",  100,"True","calibration", 1.001070e-02,all
+SimMCAR,"SimA_rep3_n115000_d5_corr65_NA25","PbP.Hybrid",  100,False,"running_time_train", 4.000000e-03,all
+SimMCAR,"SimA_rep3_n115000_d5_corr65_NA25","PbP.Hybrid",  100,False,"running_time_pred", 3.200000e-02,all
+SimMCAR,"SimA_rep3_n115000_d5_corr65_NA25","PbP.Hybrid",  500,False,"brier", 2.248313e-01,all
+SimMCAR,"SimA_rep3_n115000_d5_corr65_NA25","PbP.Hybrid",  500,"True","brier", 3.139032e-02,all
+SimMCAR,"SimA_rep3_n115000_d5_corr65_NA25","PbP.Hybrid",  500,False,"misclassification", 3.330000e-01,all
+SimMCAR,"SimA_rep3_n115000_d5_corr65_NA25","PbP.Hybrid",  500,"True","misclassification", 3.146667e-02,all
+SimMCAR,"SimA_rep3_n115000_d5_corr65_NA25","PbP.Hybrid",  500,False,mae_bayes, 1.279416e-01,all
+SimMCAR,"SimA_rep3_n115000_d5_corr65_NA25","PbP.Hybrid",  500,"True",mae_bayes, 1.279416e-01,all
+SimMCAR,"SimA_rep3_n115000_d5_corr65_NA25","PbP.Hybrid",  500,False,"calibration", 1.259276e-02,all
+SimMCAR,"SimA_rep3_n115000_d5_corr65_NA25","PbP.Hybrid",  500,"True","calibration", 1.149205e-02,all
+SimMCAR,"SimA_rep3_n115000_d5_corr65_NA25","PbP.Hybrid",  500,False,"running_time_train", 1.200000e-02,all
+SimMCAR,"SimA_rep3_n115000_d5_corr65_NA25","PbP.Hybrid",  500,False,"running_time_pred", 3.900000e-02,all
+SimMCAR,"SimA_rep3_n115000_d5_corr65_NA25","PbP.Hybrid", 1000,False,"brier", 2.117697e-01,all
+SimMCAR,"SimA_rep3_n115000_d5_corr65_NA25","PbP.Hybrid", 1000,"True","brier", 1.832868e-02,all
+SimMCAR,"SimA_rep3_n115000_d5_corr65_NA25","PbP.Hybrid", 1000,False,"misclassification", 3.265333e-01,all
+SimMCAR,"SimA_rep3_n115000_d5_corr65_NA25","PbP.Hybrid", 1000,"True","misclassification", 2.500000e-02,all
+SimMCAR,"SimA_rep3_n115000_d5_corr65_NA25","PbP.Hybrid", 1000,False,mae_bayes, 9.184986e-02,all
+SimMCAR,"SimA_rep3_n115000_d5_corr65_NA25","PbP.Hybrid", 1000,"True",mae_bayes, 9.184986e-02,all
+SimMCAR,"SimA_rep3_n115000_d5_corr65_NA25","PbP.Hybrid", 1000,False,"calibration", 7.021581e-03,all
+SimMCAR,"SimA_rep3_n115000_d5_corr65_NA25","PbP.Hybrid", 1000,"True","calibration", 5.920874e-03,all
+SimMCAR,"SimA_rep3_n115000_d5_corr65_NA25","PbP.Hybrid", 1000,False,"running_time_train", 1.800000e-02,all
+SimMCAR,"SimA_rep3_n115000_d5_corr65_NA25","PbP.Hybrid", 1000,False,"running_time_pred", 3.800000e-02,all
+SimMCAR,"SimA_rep3_n115000_d5_corr65_NA25","PbP.Hybrid", 5000,False,"brier", 1.979819e-01,all
+SimMCAR,"SimA_rep3_n115000_d5_corr65_NA25","PbP.Hybrid", 5000,"True","brier", 4.540885e-03,all
+SimMCAR,"SimA_rep3_n115000_d5_corr65_NA25","PbP.Hybrid", 5000,False,"misclassification", 3.101333e-01,all
+SimMCAR,"SimA_rep3_n115000_d5_corr65_NA25","PbP.Hybrid", 5000,"True","misclassification", 8.600000e-03,all
+SimMCAR,"SimA_rep3_n115000_d5_corr65_NA25","PbP.Hybrid", 5000,False,mae_bayes, 4.735892e-02,all
+SimMCAR,"SimA_rep3_n115000_d5_corr65_NA25","PbP.Hybrid", 5000,"True",mae_bayes, 4.735892e-02,all
+SimMCAR,"SimA_rep3_n115000_d5_corr65_NA25","PbP.Hybrid", 5000,False,"calibration", 1.187398e-03,all
+SimMCAR,"SimA_rep3_n115000_d5_corr65_NA25","PbP.Hybrid", 5000,"True","calibration", 8.669145e-05,all
+SimMCAR,"SimA_rep3_n115000_d5_corr65_NA25","PbP.Hybrid", 5000,False,"running_time_train", 4.600000e-02,all
+SimMCAR,"SimA_rep3_n115000_d5_corr65_NA25","PbP.Hybrid", 5000,False,"running_time_pred", 4.000000e-02,all
+SimMCAR,"SimA_rep3_n115000_d5_corr65_NA25","PbP.Hybrid",10000,False,"brier", 1.951777e-01,all
+SimMCAR,"SimA_rep3_n115000_d5_corr65_NA25","PbP.Hybrid",10000,"True","brier", 1.736723e-03,all
+SimMCAR,"SimA_rep3_n115000_d5_corr65_NA25","PbP.Hybrid",10000,False,"misclassification", 3.042667e-01,all
+SimMCAR,"SimA_rep3_n115000_d5_corr65_NA25","PbP.Hybrid",10000,"True","misclassification", 2.733333e-03,all
+SimMCAR,"SimA_rep3_n115000_d5_corr65_NA25","PbP.Hybrid",10000,False,mae_bayes, 2.875080e-02,all
+SimMCAR,"SimA_rep3_n115000_d5_corr65_NA25","PbP.Hybrid",10000,"True",mae_bayes, 2.875080e-02,all
+SimMCAR,"SimA_rep3_n115000_d5_corr65_NA25","PbP.Hybrid",10000,False,"calibration", 9.474615e-04,all
+SimMCAR,"SimA_rep3_n115000_d5_corr65_NA25","PbP.Hybrid",10000,"True","calibration",-1.532452e-04,all
+SimMCAR,"SimA_rep3_n115000_d5_corr65_NA25","PbP.Hybrid",10000,False,"running_time_train", 6.300000e-02,all
+SimMCAR,"SimA_rep3_n115000_d5_corr65_NA25","PbP.Hybrid",10000,False,"running_time_pred", 4.000000e-02,all
+SimMCAR,"SimA_rep3_n115000_d5_corr65_NA25","PbP.Hybrid",50000,False,"brier", 1.939057e-01,all
+SimMCAR,"SimA_rep3_n115000_d5_corr65_NA25","PbP.Hybrid",50000,"True","brier", 4.646556e-04,all
+SimMCAR,"SimA_rep3_n115000_d5_corr65_NA25","PbP.Hybrid",50000,False,"misclassification", 3.016000e-01,all
+SimMCAR,"SimA_rep3_n115000_d5_corr65_NA25","PbP.Hybrid",50000,"True","misclassification", 6.666667e-05,all
+SimMCAR,"SimA_rep3_n115000_d5_corr65_NA25","PbP.Hybrid",50000,False,mae_bayes, 1.476060e-02,all
+SimMCAR,"SimA_rep3_n115000_d5_corr65_NA25","PbP.Hybrid",50000,"True",mae_bayes, 1.476060e-02,all
+SimMCAR,"SimA_rep3_n115000_d5_corr65_NA25","PbP.Hybrid",50000,False,"calibration", 9.561696e-04,all
+SimMCAR,"SimA_rep3_n115000_d5_corr65_NA25","PbP.Hybrid",50000,"True","calibration",-1.445371e-04,all
+SimMCAR,"SimA_rep3_n115000_d5_corr65_NA25","PbP.Hybrid",50000,False,"running_time_train", 2.310000e-01,all
+SimMCAR,"SimA_rep3_n115000_d5_corr65_NA25","PbP.Hybrid",50000,False,"running_time_pred", 3.600000e-02,all
+SimMCAR,"SimA_rep4_n115000_d5_corr65_NA25","PbP.Hybrid",  100,False,"brier", 2.186011e-01,all
+SimMCAR,"SimA_rep4_n115000_d5_corr65_NA25","PbP.Hybrid",  100,"True","brier", 2.367970e-02,all
+SimMCAR,"SimA_rep4_n115000_d5_corr65_NA25","PbP.Hybrid",  100,False,"misclassification", 3.293333e-01,all
+SimMCAR,"SimA_rep4_n115000_d5_corr65_NA25","PbP.Hybrid",  100,"True","misclassification", 2.873333e-02,all
+SimMCAR,"SimA_rep4_n115000_d5_corr65_NA25","PbP.Hybrid",  100,False,mae_bayes, 1.190656e-01,all
+SimMCAR,"SimA_rep4_n115000_d5_corr65_NA25","PbP.Hybrid",  100,"True",mae_bayes, 1.190656e-01,all
+SimMCAR,"SimA_rep4_n115000_d5_corr65_NA25","PbP.Hybrid",  100,False,"calibration", 1.209201e-02,all
+SimMCAR,"SimA_rep4_n115000_d5_corr65_NA25","PbP.Hybrid",  100,"True","calibration", 1.103487e-02,all
+SimMCAR,"SimA_rep4_n115000_d5_corr65_NA25","PbP.Hybrid",  100,False,"running_time_train", 5.000000e-03,all
+SimMCAR,"SimA_rep4_n115000_d5_corr65_NA25","PbP.Hybrid",  100,False,"running_time_pred", 3.700000e-02,all
+SimMCAR,"SimA_rep4_n115000_d5_corr65_NA25","PbP.Hybrid",  500,False,"brier", 2.430701e-01,all
+SimMCAR,"SimA_rep4_n115000_d5_corr65_NA25","PbP.Hybrid",  500,"True","brier", 4.814863e-02,all
+SimMCAR,"SimA_rep4_n115000_d5_corr65_NA25","PbP.Hybrid",  500,False,"misclassification", 3.518000e-01,all
+SimMCAR,"SimA_rep4_n115000_d5_corr65_NA25","PbP.Hybrid",  500,"True","misclassification", 5.120000e-02,all
+SimMCAR,"SimA_rep4_n115000_d5_corr65_NA25","PbP.Hybrid",  500,False,mae_bayes, 1.609171e-01,all
+SimMCAR,"SimA_rep4_n115000_d5_corr65_NA25","PbP.Hybrid",  500,"True",mae_bayes, 1.609171e-01,all
+SimMCAR,"SimA_rep4_n115000_d5_corr65_NA25","PbP.Hybrid",  500,False,"calibration", 2.132130e-02,all
+SimMCAR,"SimA_rep4_n115000_d5_corr65_NA25","PbP.Hybrid",  500,"True","calibration", 2.026415e-02,all
+SimMCAR,"SimA_rep4_n115000_d5_corr65_NA25","PbP.Hybrid",  500,False,"running_time_train", 1.400000e-02,all
+SimMCAR,"SimA_rep4_n115000_d5_corr65_NA25","PbP.Hybrid",  500,False,"running_time_pred", 3.200000e-02,all
+SimMCAR,"SimA_rep4_n115000_d5_corr65_NA25","PbP.Hybrid", 1000,False,"brier", 2.242855e-01,all
+SimMCAR,"SimA_rep4_n115000_d5_corr65_NA25","PbP.Hybrid", 1000,"True","brier", 2.936407e-02,all
+SimMCAR,"SimA_rep4_n115000_d5_corr65_NA25","PbP.Hybrid", 1000,False,"misclassification", 3.367333e-01,all
+SimMCAR,"SimA_rep4_n115000_d5_corr65_NA25","PbP.Hybrid", 1000,"True","misclassification", 3.613333e-02,all
+SimMCAR,"SimA_rep4_n115000_d5_corr65_NA25","PbP.Hybrid", 1000,False,mae_bayes, 1.262930e-01,all
+SimMCAR,"SimA_rep4_n115000_d5_corr65_NA25","PbP.Hybrid", 1000,"True",mae_bayes, 1.262930e-01,all
+SimMCAR,"SimA_rep4_n115000_d5_corr65_NA25","PbP.Hybrid", 1000,False,"calibration", 1.024089e-02,all
+SimMCAR,"SimA_rep4_n115000_d5_corr65_NA25","PbP.Hybrid", 1000,"True","calibration", 9.183747e-03,all
+SimMCAR,"SimA_rep4_n115000_d5_corr65_NA25","PbP.Hybrid", 1000,False,"running_time_train", 1.800000e-02,all
+SimMCAR,"SimA_rep4_n115000_d5_corr65_NA25","PbP.Hybrid", 1000,False,"running_time_pred", 3.800000e-02,all
+SimMCAR,"SimA_rep4_n115000_d5_corr65_NA25","PbP.Hybrid", 5000,False,"brier", 2.004239e-01,all
+SimMCAR,"SimA_rep4_n115000_d5_corr65_NA25","PbP.Hybrid", 5000,"True","brier", 5.502415e-03,all
+SimMCAR,"SimA_rep4_n115000_d5_corr65_NA25","PbP.Hybrid", 5000,False,"misclassification", 3.116000e-01,all
+SimMCAR,"SimA_rep4_n115000_d5_corr65_NA25","PbP.Hybrid", 5000,"True","misclassification", 1.100000e-02,all
+SimMCAR,"SimA_rep4_n115000_d5_corr65_NA25","PbP.Hybrid", 5000,False,mae_bayes, 5.038127e-02,all
+SimMCAR,"SimA_rep4_n115000_d5_corr65_NA25","PbP.Hybrid", 5000,"True",mae_bayes, 5.038127e-02,all
+SimMCAR,"SimA_rep4_n115000_d5_corr65_NA25","PbP.Hybrid", 5000,False,"calibration", 1.648011e-03,all
+SimMCAR,"SimA_rep4_n115000_d5_corr65_NA25","PbP.Hybrid", 5000,"True","calibration", 5.908637e-04,all
+SimMCAR,"SimA_rep4_n115000_d5_corr65_NA25","PbP.Hybrid", 5000,False,"running_time_train", 3.800000e-02,all
+SimMCAR,"SimA_rep4_n115000_d5_corr65_NA25","PbP.Hybrid", 5000,False,"running_time_pred", 4.000000e-02,all
+SimMCAR,"SimA_rep4_n115000_d5_corr65_NA25","PbP.Hybrid",10000,False,"brier", 1.968913e-01,all
+SimMCAR,"SimA_rep4_n115000_d5_corr65_NA25","PbP.Hybrid",10000,"True","brier", 1.969891e-03,all
+SimMCAR,"SimA_rep4_n115000_d5_corr65_NA25","PbP.Hybrid",10000,False,"misclassification", 3.068000e-01,all
+SimMCAR,"SimA_rep4_n115000_d5_corr65_NA25","PbP.Hybrid",10000,"True","misclassification", 6.200000e-03,all
+SimMCAR,"SimA_rep4_n115000_d5_corr65_NA25","PbP.Hybrid",10000,False,mae_bayes, 3.348728e-02,all
+SimMCAR,"SimA_rep4_n115000_d5_corr65_NA25","PbP.Hybrid",10000,"True",mae_bayes, 3.348728e-02,all
+SimMCAR,"SimA_rep4_n115000_d5_corr65_NA25","PbP.Hybrid",10000,False,"calibration", 1.260351e-03,all
+SimMCAR,"SimA_rep4_n115000_d5_corr65_NA25","PbP.Hybrid",10000,"True","calibration", 2.032031e-04,all
+SimMCAR,"SimA_rep4_n115000_d5_corr65_NA25","PbP.Hybrid",10000,False,"running_time_train", 5.700000e-02,all
+SimMCAR,"SimA_rep4_n115000_d5_corr65_NA25","PbP.Hybrid",10000,False,"running_time_pred", 3.900000e-02,all
+SimMCAR,"SimA_rep4_n115000_d5_corr65_NA25","PbP.Hybrid",50000,False,"brier", 1.953271e-01,all
+SimMCAR,"SimA_rep4_n115000_d5_corr65_NA25","PbP.Hybrid",50000,"True","brier", 4.056845e-04,all
+SimMCAR,"SimA_rep4_n115000_d5_corr65_NA25","PbP.Hybrid",50000,False,"misclassification", 3.032667e-01,all
+SimMCAR,"SimA_rep4_n115000_d5_corr65_NA25","PbP.Hybrid",50000,"True","misclassification", 2.666667e-03,all
+SimMCAR,"SimA_rep4_n115000_d5_corr65_NA25","PbP.Hybrid",50000,False,mae_bayes, 1.486603e-02,all
+SimMCAR,"SimA_rep4_n115000_d5_corr65_NA25","PbP.Hybrid",50000,"True",mae_bayes, 1.486603e-02,all
+SimMCAR,"SimA_rep4_n115000_d5_corr65_NA25","PbP.Hybrid",50000,False,"calibration", 9.594387e-04,all
+SimMCAR,"SimA_rep4_n115000_d5_corr65_NA25","PbP.Hybrid",50000,"True","calibration",-9.770878e-05,all
+SimMCAR,"SimA_rep4_n115000_d5_corr65_NA25","PbP.Hybrid",50000,False,"running_time_train", 3.320000e-01,all
+SimMCAR,"SimA_rep4_n115000_d5_corr65_NA25","PbP.Hybrid",50000,False,"running_time_pred", 3.900000e-02,all
+SimMCAR,"SimA_rep5_n115000_d5_corr65_NA25","PbP.Hybrid",  100,False,"brier", 2.409689e-01,all
+SimMCAR,"SimA_rep5_n115000_d5_corr65_NA25","PbP.Hybrid",  100,"True","brier", 4.710907e-02,all
+SimMCAR,"SimA_rep5_n115000_d5_corr65_NA25","PbP.Hybrid",  100,False,"misclassification", 3.446667e-01,all
+SimMCAR,"SimA_rep5_n115000_d5_corr65_NA25","PbP.Hybrid",  100,"True","misclassification", 3.946667e-02,all
+SimMCAR,"SimA_rep5_n115000_d5_corr65_NA25","PbP.Hybrid",  100,False,mae_bayes, 1.666861e-01,all
+SimMCAR,"SimA_rep5_n115000_d5_corr65_NA25","PbP.Hybrid",  100,"True",mae_bayes, 1.666861e-01,all
+SimMCAR,"SimA_rep5_n115000_d5_corr65_NA25","PbP.Hybrid",  100,False,"calibration", 2.424794e-02,all
+SimMCAR,"SimA_rep5_n115000_d5_corr65_NA25","PbP.Hybrid",  100,"True","calibration", 2.330847e-02,all
+SimMCAR,"SimA_rep5_n115000_d5_corr65_NA25","PbP.Hybrid",  100,False,"running_time_train", 5.000000e-03,all
+SimMCAR,"SimA_rep5_n115000_d5_corr65_NA25","PbP.Hybrid",  100,False,"running_time_pred", 3.200000e-02,all
+SimMCAR,"SimA_rep5_n115000_d5_corr65_NA25","PbP.Hybrid",  500,False,"brier", 2.222202e-01,all
+SimMCAR,"SimA_rep5_n115000_d5_corr65_NA25","PbP.Hybrid",  500,"True","brier", 2.836039e-02,all
+SimMCAR,"SimA_rep5_n115000_d5_corr65_NA25","PbP.Hybrid",  500,False,"misclassification", 3.365333e-01,all
+SimMCAR,"SimA_rep5_n115000_d5_corr65_NA25","PbP.Hybrid",  500,"True","misclassification", 3.133333e-02,all
+SimMCAR,"SimA_rep5_n115000_d5_corr65_NA25","PbP.Hybrid",  500,False,mae_bayes, 1.247927e-01,all
+SimMCAR,"SimA_rep5_n115000_d5_corr65_NA25","PbP.Hybrid",  500,"True",mae_bayes, 1.247927e-01,all
+SimMCAR,"SimA_rep5_n115000_d5_corr65_NA25","PbP.Hybrid",  500,False,"calibration", 8.834069e-03,all
+SimMCAR,"SimA_rep5_n115000_d5_corr65_NA25","PbP.Hybrid",  500,"True","calibration", 7.894592e-03,all
+SimMCAR,"SimA_rep5_n115000_d5_corr65_NA25","PbP.Hybrid",  500,False,"running_time_train", 1.200000e-02,all
+SimMCAR,"SimA_rep5_n115000_d5_corr65_NA25","PbP.Hybrid",  500,False,"running_time_pred", 3.400000e-02,all
+SimMCAR,"SimA_rep5_n115000_d5_corr65_NA25","PbP.Hybrid", 1000,False,"brier", 2.140241e-01,all
+SimMCAR,"SimA_rep5_n115000_d5_corr65_NA25","PbP.Hybrid", 1000,"True","brier", 2.016424e-02,all
+SimMCAR,"SimA_rep5_n115000_d5_corr65_NA25","PbP.Hybrid", 1000,False,"misclassification", 3.252667e-01,all
+SimMCAR,"SimA_rep5_n115000_d5_corr65_NA25","PbP.Hybrid", 1000,"True","misclassification", 2.006667e-02,all
+SimMCAR,"SimA_rep5_n115000_d5_corr65_NA25","PbP.Hybrid", 1000,False,mae_bayes, 1.042355e-01,all
+SimMCAR,"SimA_rep5_n115000_d5_corr65_NA25","PbP.Hybrid", 1000,"True",mae_bayes, 1.042355e-01,all
+SimMCAR,"SimA_rep5_n115000_d5_corr65_NA25","PbP.Hybrid", 1000,False,"calibration", 6.087099e-03,all
+SimMCAR,"SimA_rep5_n115000_d5_corr65_NA25","PbP.Hybrid", 1000,"True","calibration", 5.147622e-03,all
+SimMCAR,"SimA_rep5_n115000_d5_corr65_NA25","PbP.Hybrid", 1000,False,"running_time_train", 1.800000e-02,all
+SimMCAR,"SimA_rep5_n115000_d5_corr65_NA25","PbP.Hybrid", 1000,False,"running_time_pred", 3.500000e-02,all
+SimMCAR,"SimA_rep5_n115000_d5_corr65_NA25","PbP.Hybrid", 5000,False,"brier", 1.981631e-01,all
+SimMCAR,"SimA_rep5_n115000_d5_corr65_NA25","PbP.Hybrid", 5000,"True","brier", 4.303269e-03,all
+SimMCAR,"SimA_rep5_n115000_d5_corr65_NA25","PbP.Hybrid", 5000,False,"misclassification", 3.064667e-01,all
+SimMCAR,"SimA_rep5_n115000_d5_corr65_NA25","PbP.Hybrid", 5000,"True","misclassification", 1.266667e-03,all
+SimMCAR,"SimA_rep5_n115000_d5_corr65_NA25","PbP.Hybrid", 5000,False,mae_bayes, 4.739104e-02,all
+SimMCAR,"SimA_rep5_n115000_d5_corr65_NA25","PbP.Hybrid", 5000,"True",mae_bayes, 4.739104e-02,all
+SimMCAR,"SimA_rep5_n115000_d5_corr65_NA25","PbP.Hybrid", 5000,False,"calibration", 1.465944e-03,all
+SimMCAR,"SimA_rep5_n115000_d5_corr65_NA25","PbP.Hybrid", 5000,"True","calibration", 5.264674e-04,all
+SimMCAR,"SimA_rep5_n115000_d5_corr65_NA25","PbP.Hybrid", 5000,False,"running_time_train", 4.000000e-02,all
+SimMCAR,"SimA_rep5_n115000_d5_corr65_NA25","PbP.Hybrid", 5000,False,"running_time_pred", 4.000000e-02,all
+SimMCAR,"SimA_rep5_n115000_d5_corr65_NA25","PbP.Hybrid",10000,False,"brier", 1.959206e-01,all
+SimMCAR,"SimA_rep5_n115000_d5_corr65_NA25","PbP.Hybrid",10000,"True","brier", 2.060802e-03,all
+SimMCAR,"SimA_rep5_n115000_d5_corr65_NA25","PbP.Hybrid",10000,False,"misclassification", 3.076000e-01,all
+SimMCAR,"SimA_rep5_n115000_d5_corr65_NA25","PbP.Hybrid",10000,"True","misclassification", 2.400000e-03,all
+SimMCAR,"SimA_rep5_n115000_d5_corr65_NA25","PbP.Hybrid",10000,False,mae_bayes, 3.579854e-02,all
+SimMCAR,"SimA_rep5_n115000_d5_corr65_NA25","PbP.Hybrid",10000,"True",mae_bayes, 3.579854e-02,all
+SimMCAR,"SimA_rep5_n115000_d5_corr65_NA25","PbP.Hybrid",10000,False,"calibration", 1.039689e-03,all
+SimMCAR,"SimA_rep5_n115000_d5_corr65_NA25","PbP.Hybrid",10000,"True","calibration", 1.002122e-04,all
+SimMCAR,"SimA_rep5_n115000_d5_corr65_NA25","PbP.Hybrid",10000,False,"running_time_train", 6.300000e-02,all
+SimMCAR,"SimA_rep5_n115000_d5_corr65_NA25","PbP.Hybrid",10000,False,"running_time_pred", 3.700000e-02,all
+SimMCAR,"SimA_rep5_n115000_d5_corr65_NA25","PbP.Hybrid",50000,False,"brier", 1.941874e-01,all
+SimMCAR,"SimA_rep5_n115000_d5_corr65_NA25","PbP.Hybrid",50000,"True","brier", 3.276048e-04,all
+SimMCAR,"SimA_rep5_n115000_d5_corr65_NA25","PbP.Hybrid",50000,False,"misclassification", 3.064667e-01,all
+SimMCAR,"SimA_rep5_n115000_d5_corr65_NA25","PbP.Hybrid",50000,"True","misclassification", 1.266667e-03,all
+SimMCAR,"SimA_rep5_n115000_d5_corr65_NA25","PbP.Hybrid",50000,False,mae_bayes, 1.528733e-02,all
+SimMCAR,"SimA_rep5_n115000_d5_corr65_NA25","PbP.Hybrid",50000,"True",mae_bayes, 1.528733e-02,all
+SimMCAR,"SimA_rep5_n115000_d5_corr65_NA25","PbP.Hybrid",50000,False,"calibration", 1.077137e-03,all
+SimMCAR,"SimA_rep5_n115000_d5_corr65_NA25","PbP.Hybrid",50000,"True","calibration", 1.376606e-04,all
+SimMCAR,"SimA_rep5_n115000_d5_corr65_NA25","PbP.Hybrid",50000,False,"running_time_train", 3.050000e-01,all
+SimMCAR,"SimA_rep5_n115000_d5_corr65_NA25","PbP.Hybrid",50000,False,"running_time_pred", 3.800000e-02,all
+SimMCAR,"SimA_rep6_n115000_d5_corr65_NA25","PbP.Hybrid",  100,False,"brier", 2.285702e-01,all
+SimMCAR,"SimA_rep6_n115000_d5_corr65_NA25","PbP.Hybrid",  100,"True","brier", 3.474109e-02,all
+SimMCAR,"SimA_rep6_n115000_d5_corr65_NA25","PbP.Hybrid",  100,False,"misclassification", 3.383333e-01,all
+SimMCAR,"SimA_rep6_n115000_d5_corr65_NA25","PbP.Hybrid",  100,"True","misclassification", 3.480000e-02,all
+SimMCAR,"SimA_rep6_n115000_d5_corr65_NA25","PbP.Hybrid",  100,False,mae_bayes, 1.380897e-01,all
+SimMCAR,"SimA_rep6_n115000_d5_corr65_NA25","PbP.Hybrid",  100,"True",mae_bayes, 1.380897e-01,all
+SimMCAR,"SimA_rep6_n115000_d5_corr65_NA25","PbP.Hybrid",  100,False,"calibration", 1.622913e-02,all
+SimMCAR,"SimA_rep6_n115000_d5_corr65_NA25","PbP.Hybrid",  100,"True","calibration", 1.536323e-02,all
+SimMCAR,"SimA_rep6_n115000_d5_corr65_NA25","PbP.Hybrid",  100,False,"running_time_train", 5.000000e-03,all
+SimMCAR,"SimA_rep6_n115000_d5_corr65_NA25","PbP.Hybrid",  100,False,"running_time_pred", 3.000000e-02,all
+SimMCAR,"SimA_rep6_n115000_d5_corr65_NA25","PbP.Hybrid",  500,False,"brier", 2.201416e-01,all
+SimMCAR,"SimA_rep6_n115000_d5_corr65_NA25","PbP.Hybrid",  500,"True","brier", 2.631249e-02,all
+SimMCAR,"SimA_rep6_n115000_d5_corr65_NA25","PbP.Hybrid",  500,False,"misclassification", 3.258000e-01,all
+SimMCAR,"SimA_rep6_n115000_d5_corr65_NA25","PbP.Hybrid",  500,"True","misclassification", 2.226667e-02,all
+SimMCAR,"SimA_rep6_n115000_d5_corr65_NA25","PbP.Hybrid",  500,False,mae_bayes, 1.130316e-01,all
+SimMCAR,"SimA_rep6_n115000_d5_corr65_NA25","PbP.Hybrid",  500,"True",mae_bayes, 1.130316e-01,all
+SimMCAR,"SimA_rep6_n115000_d5_corr65_NA25","PbP.Hybrid",  500,False,"calibration", 1.239392e-02,all
+SimMCAR,"SimA_rep6_n115000_d5_corr65_NA25","PbP.Hybrid",  500,"True","calibration", 1.152802e-02,all
+SimMCAR,"SimA_rep6_n115000_d5_corr65_NA25","PbP.Hybrid",  500,False,"running_time_train", 1.400000e-02,all
+SimMCAR,"SimA_rep6_n115000_d5_corr65_NA25","PbP.Hybrid",  500,False,"running_time_pred", 3.500000e-02,all
+SimMCAR,"SimA_rep6_n115000_d5_corr65_NA25","PbP.Hybrid", 1000,False,"brier", 2.115745e-01,all
+SimMCAR,"SimA_rep6_n115000_d5_corr65_NA25","PbP.Hybrid", 1000,"True","brier", 1.774541e-02,all
+SimMCAR,"SimA_rep6_n115000_d5_corr65_NA25","PbP.Hybrid", 1000,False,"misclassification", 3.282667e-01,all
+SimMCAR,"SimA_rep6_n115000_d5_corr65_NA25","PbP.Hybrid", 1000,"True","misclassification", 2.473333e-02,all
+SimMCAR,"SimA_rep6_n115000_d5_corr65_NA25","PbP.Hybrid", 1000,False,mae_bayes, 1.003959e-01,all
+SimMCAR,"SimA_rep6_n115000_d5_corr65_NA25","PbP.Hybrid", 1000,"True",mae_bayes, 1.003959e-01,all
+SimMCAR,"SimA_rep6_n115000_d5_corr65_NA25","PbP.Hybrid", 1000,False,"calibration", 7.178836e-03,all
+SimMCAR,"SimA_rep6_n115000_d5_corr65_NA25","PbP.Hybrid", 1000,"True","calibration", 6.312940e-03,all
+SimMCAR,"SimA_rep6_n115000_d5_corr65_NA25","PbP.Hybrid", 1000,False,"running_time_train", 1.800000e-02,all
+SimMCAR,"SimA_rep6_n115000_d5_corr65_NA25","PbP.Hybrid", 1000,False,"running_time_pred", 3.800000e-02,all
+SimMCAR,"SimA_rep6_n115000_d5_corr65_NA25","PbP.Hybrid", 5000,False,"brier", 1.990675e-01,all
+SimMCAR,"SimA_rep6_n115000_d5_corr65_NA25","PbP.Hybrid", 5000,"True","brier", 5.238450e-03,all
+SimMCAR,"SimA_rep6_n115000_d5_corr65_NA25","PbP.Hybrid", 5000,False,"misclassification", 3.161333e-01,all
+SimMCAR,"SimA_rep6_n115000_d5_corr65_NA25","PbP.Hybrid", 5000,"True","misclassification", 1.260000e-02,all
+SimMCAR,"SimA_rep6_n115000_d5_corr65_NA25","PbP.Hybrid", 5000,False,mae_bayes, 4.444988e-02,all
+SimMCAR,"SimA_rep6_n115000_d5_corr65_NA25","PbP.Hybrid", 5000,"True",mae_bayes, 4.444988e-02,all
+SimMCAR,"SimA_rep6_n115000_d5_corr65_NA25","PbP.Hybrid", 5000,False,"calibration", 1.533271e-03,all
+SimMCAR,"SimA_rep6_n115000_d5_corr65_NA25","PbP.Hybrid", 5000,"True","calibration", 6.673760e-04,all
+SimMCAR,"SimA_rep6_n115000_d5_corr65_NA25","PbP.Hybrid", 5000,False,"running_time_train", 5.200000e-02,all
+SimMCAR,"SimA_rep6_n115000_d5_corr65_NA25","PbP.Hybrid", 5000,False,"running_time_pred", 4.000000e-02,all
+SimMCAR,"SimA_rep6_n115000_d5_corr65_NA25","PbP.Hybrid",10000,False,"brier", 1.966662e-01,all
+SimMCAR,"SimA_rep6_n115000_d5_corr65_NA25","PbP.Hybrid",10000,"True","brier", 2.837079e-03,all
+SimMCAR,"SimA_rep6_n115000_d5_corr65_NA25","PbP.Hybrid",10000,False,"misclassification", 3.122000e-01,all
+SimMCAR,"SimA_rep6_n115000_d5_corr65_NA25","PbP.Hybrid",10000,"True","misclassification", 8.666667e-03,all
+SimMCAR,"SimA_rep6_n115000_d5_corr65_NA25","PbP.Hybrid",10000,False,mae_bayes, 3.301635e-02,all
+SimMCAR,"SimA_rep6_n115000_d5_corr65_NA25","PbP.Hybrid",10000,"True",mae_bayes, 3.301635e-02,all
+SimMCAR,"SimA_rep6_n115000_d5_corr65_NA25","PbP.Hybrid",10000,False,"calibration", 1.147133e-03,all
+SimMCAR,"SimA_rep6_n115000_d5_corr65_NA25","PbP.Hybrid",10000,"True","calibration", 2.812374e-04,all
+SimMCAR,"SimA_rep6_n115000_d5_corr65_NA25","PbP.Hybrid",10000,False,"running_time_train", 1.310000e-01,all
+SimMCAR,"SimA_rep6_n115000_d5_corr65_NA25","PbP.Hybrid",10000,False,"running_time_pred", 3.900000e-02,all
+SimMCAR,"SimA_rep6_n115000_d5_corr65_NA25","PbP.Hybrid",50000,False,"brier", 1.945519e-01,all
+SimMCAR,"SimA_rep6_n115000_d5_corr65_NA25","PbP.Hybrid",50000,"True","brier", 7.228521e-04,all
+SimMCAR,"SimA_rep6_n115000_d5_corr65_NA25","PbP.Hybrid",50000,False,"misclassification", 3.048000e-01,all
+SimMCAR,"SimA_rep6_n115000_d5_corr65_NA25","PbP.Hybrid",50000,"True","misclassification", 1.266667e-03,all
+SimMCAR,"SimA_rep6_n115000_d5_corr65_NA25","PbP.Hybrid",50000,False,mae_bayes, 1.366550e-02,all
+SimMCAR,"SimA_rep6_n115000_d5_corr65_NA25","PbP.Hybrid",50000,"True",mae_bayes, 1.366550e-02,all
+SimMCAR,"SimA_rep6_n115000_d5_corr65_NA25","PbP.Hybrid",50000,False,"calibration", 9.064787e-04,all
+SimMCAR,"SimA_rep6_n115000_d5_corr65_NA25","PbP.Hybrid",50000,"True","calibration", 4.058351e-05,all
+SimMCAR,"SimA_rep6_n115000_d5_corr65_NA25","PbP.Hybrid",50000,False,"running_time_train", 2.570000e-01,all
+SimMCAR,"SimA_rep6_n115000_d5_corr65_NA25","PbP.Hybrid",50000,False,"running_time_pred", 3.800000e-02,all
+SimMCAR,"SimA_rep7_n115000_d5_corr65_NA25","PbP.Hybrid",  100,False,"brier", 2.233915e-01,all
+SimMCAR,"SimA_rep7_n115000_d5_corr65_NA25","PbP.Hybrid",  100,"True","brier", 3.168059e-02,all
+SimMCAR,"SimA_rep7_n115000_d5_corr65_NA25","PbP.Hybrid",  100,False,"misclassification", 3.356667e-01,all
+SimMCAR,"SimA_rep7_n115000_d5_corr65_NA25","PbP.Hybrid",  100,"True","misclassification", 3.793333e-02,all
+SimMCAR,"SimA_rep7_n115000_d5_corr65_NA25","PbP.Hybrid",  100,False,mae_bayes, 1.261893e-01,all
+SimMCAR,"SimA_rep7_n115000_d5_corr65_NA25","PbP.Hybrid",  100,"True",mae_bayes, 1.261893e-01,all
+SimMCAR,"SimA_rep7_n115000_d5_corr65_NA25","PbP.Hybrid",  100,False,"calibration", 9.027007e-03,all
+SimMCAR,"SimA_rep7_n115000_d5_corr65_NA25","PbP.Hybrid",  100,"True","calibration", 8.011011e-03,all
+SimMCAR,"SimA_rep7_n115000_d5_corr65_NA25","PbP.Hybrid",  100,False,"running_time_train", 4.000000e-03,all
+SimMCAR,"SimA_rep7_n115000_d5_corr65_NA25","PbP.Hybrid",  100,False,"running_time_pred", 3.000000e-02,all
+SimMCAR,"SimA_rep7_n115000_d5_corr65_NA25","PbP.Hybrid",  500,False,"brier", 2.267321e-01,all
+SimMCAR,"SimA_rep7_n115000_d5_corr65_NA25","PbP.Hybrid",  500,"True","brier", 3.502123e-02,all
+SimMCAR,"SimA_rep7_n115000_d5_corr65_NA25","PbP.Hybrid",  500,False,"misclassification", 3.362667e-01,all
+SimMCAR,"SimA_rep7_n115000_d5_corr65_NA25","PbP.Hybrid",  500,"True","misclassification", 3.853333e-02,all
+SimMCAR,"SimA_rep7_n115000_d5_corr65_NA25","PbP.Hybrid",  500,False,mae_bayes, 1.311119e-01,all
+SimMCAR,"SimA_rep7_n115000_d5_corr65_NA25","PbP.Hybrid",  500,"True",mae_bayes, 1.311119e-01,all
+SimMCAR,"SimA_rep7_n115000_d5_corr65_NA25","PbP.Hybrid",  500,False,"calibration", 1.180753e-02,all
+SimMCAR,"SimA_rep7_n115000_d5_corr65_NA25","PbP.Hybrid",  500,"True","calibration", 1.079153e-02,all
+SimMCAR,"SimA_rep7_n115000_d5_corr65_NA25","PbP.Hybrid",  500,False,"running_time_train", 1.500000e-02,all
+SimMCAR,"SimA_rep7_n115000_d5_corr65_NA25","PbP.Hybrid",  500,False,"running_time_pred", 3.700000e-02,all
+SimMCAR,"SimA_rep7_n115000_d5_corr65_NA25","PbP.Hybrid", 1000,False,"brier", 2.091578e-01,all
+SimMCAR,"SimA_rep7_n115000_d5_corr65_NA25","PbP.Hybrid", 1000,"True","brier", 1.744690e-02,all
+SimMCAR,"SimA_rep7_n115000_d5_corr65_NA25","PbP.Hybrid", 1000,False,"misclassification", 3.209333e-01,all
+SimMCAR,"SimA_rep7_n115000_d5_corr65_NA25","PbP.Hybrid", 1000,"True","misclassification", 2.320000e-02,all
+SimMCAR,"SimA_rep7_n115000_d5_corr65_NA25","PbP.Hybrid", 1000,False,mae_bayes, 9.136496e-02,all
+SimMCAR,"SimA_rep7_n115000_d5_corr65_NA25","PbP.Hybrid", 1000,"True",mae_bayes, 9.136496e-02,all
+SimMCAR,"SimA_rep7_n115000_d5_corr65_NA25","PbP.Hybrid", 1000,False,"calibration", 4.003914e-03,all
+SimMCAR,"SimA_rep7_n115000_d5_corr65_NA25","PbP.Hybrid", 1000,"True","calibration", 2.987918e-03,all
+SimMCAR,"SimA_rep7_n115000_d5_corr65_NA25","PbP.Hybrid", 1000,False,"running_time_train", 1.800000e-02,all
+SimMCAR,"SimA_rep7_n115000_d5_corr65_NA25","PbP.Hybrid", 1000,False,"running_time_pred", 3.800000e-02,all
+SimMCAR,"SimA_rep7_n115000_d5_corr65_NA25","PbP.Hybrid", 5000,False,"brier", 1.957231e-01,all
+SimMCAR,"SimA_rep7_n115000_d5_corr65_NA25","PbP.Hybrid", 5000,"True","brier", 4.012179e-03,all
+SimMCAR,"SimA_rep7_n115000_d5_corr65_NA25","PbP.Hybrid", 5000,False,"misclassification", 3.044667e-01,all
+SimMCAR,"SimA_rep7_n115000_d5_corr65_NA25","PbP.Hybrid", 5000,"True","misclassification", 6.733333e-03,all
+SimMCAR,"SimA_rep7_n115000_d5_corr65_NA25","PbP.Hybrid", 5000,False,mae_bayes, 4.548970e-02,all
+SimMCAR,"SimA_rep7_n115000_d5_corr65_NA25","PbP.Hybrid", 5000,"True",mae_bayes, 4.548970e-02,all
+SimMCAR,"SimA_rep7_n115000_d5_corr65_NA25","PbP.Hybrid", 5000,False,"calibration", 1.122024e-03,all
+SimMCAR,"SimA_rep7_n115000_d5_corr65_NA25","PbP.Hybrid", 5000,"True","calibration", 1.060275e-04,all
+SimMCAR,"SimA_rep7_n115000_d5_corr65_NA25","PbP.Hybrid", 5000,False,"running_time_train", 4.000000e-02,all
+SimMCAR,"SimA_rep7_n115000_d5_corr65_NA25","PbP.Hybrid", 5000,False,"running_time_pred", 4.200000e-02,all
+SimMCAR,"SimA_rep7_n115000_d5_corr65_NA25","PbP.Hybrid",10000,False,"brier", 1.934330e-01,all
+SimMCAR,"SimA_rep7_n115000_d5_corr65_NA25","PbP.Hybrid",10000,"True","brier", 1.722088e-03,all
+SimMCAR,"SimA_rep7_n115000_d5_corr65_NA25","PbP.Hybrid",10000,False,"misclassification", 3.017333e-01,all
+SimMCAR,"SimA_rep7_n115000_d5_corr65_NA25","PbP.Hybrid",10000,"True","misclassification", 4.000000e-03,all
+SimMCAR,"SimA_rep7_n115000_d5_corr65_NA25","PbP.Hybrid",10000,False,mae_bayes, 3.145648e-02,all
+SimMCAR,"SimA_rep7_n115000_d5_corr65_NA25","PbP.Hybrid",10000,"True",mae_bayes, 3.145648e-02,all
+SimMCAR,"SimA_rep7_n115000_d5_corr65_NA25","PbP.Hybrid",10000,False,"calibration", 8.445686e-04,all
+SimMCAR,"SimA_rep7_n115000_d5_corr65_NA25","PbP.Hybrid",10000,"True","calibration",-1.714275e-04,all
+SimMCAR,"SimA_rep7_n115000_d5_corr65_NA25","PbP.Hybrid",10000,False,"running_time_train", 6.000000e-02,all
+SimMCAR,"SimA_rep7_n115000_d5_corr65_NA25","PbP.Hybrid",10000,False,"running_time_pred", 4.300000e-02,all
+SimMCAR,"SimA_rep7_n115000_d5_corr65_NA25","PbP.Hybrid",50000,False,"brier", 1.920935e-01,all
+SimMCAR,"SimA_rep7_n115000_d5_corr65_NA25","PbP.Hybrid",50000,"True","brier", 3.826173e-04,all
+SimMCAR,"SimA_rep7_n115000_d5_corr65_NA25","PbP.Hybrid",50000,False,"misclassification", 2.974000e-01,all
+SimMCAR,"SimA_rep7_n115000_d5_corr65_NA25","PbP.Hybrid",50000,"True","misclassification",-3.333333e-04,all
+SimMCAR,"SimA_rep7_n115000_d5_corr65_NA25","PbP.Hybrid",50000,False,mae_bayes, 1.334288e-02,all
+SimMCAR,"SimA_rep7_n115000_d5_corr65_NA25","PbP.Hybrid",50000,"True",mae_bayes, 1.334288e-02,all
+SimMCAR,"SimA_rep7_n115000_d5_corr65_NA25","PbP.Hybrid",50000,False,"calibration", 9.079021e-04,all
+SimMCAR,"SimA_rep7_n115000_d5_corr65_NA25","PbP.Hybrid",50000,"True","calibration",-1.080940e-04,all
+SimMCAR,"SimA_rep7_n115000_d5_corr65_NA25","PbP.Hybrid",50000,False,"running_time_train", 3.100000e-01,all
+SimMCAR,"SimA_rep7_n115000_d5_corr65_NA25","PbP.Hybrid",50000,False,"running_time_pred", 3.800000e-02,all
+SimMCAR,"SimA_rep8_n115000_d5_corr65_NA25","PbP.Hybrid",  100,False,"brier", 2.226922e-01,all
+SimMCAR,"SimA_rep8_n115000_d5_corr65_NA25","PbP.Hybrid",  100,"True","brier", 3.074689e-02,all
+SimMCAR,"SimA_rep8_n115000_d5_corr65_NA25","PbP.Hybrid",  100,False,"misclassification", 3.338000e-01,all
+SimMCAR,"SimA_rep8_n115000_d5_corr65_NA25","PbP.Hybrid",  100,"True","misclassification", 3.286667e-02,all
+SimMCAR,"SimA_rep8_n115000_d5_corr65_NA25","PbP.Hybrid",  100,False,mae_bayes, 1.376076e-01,all
+SimMCAR,"SimA_rep8_n115000_d5_corr65_NA25","PbP.Hybrid",  100,"True",mae_bayes, 1.376076e-01,all
+SimMCAR,"SimA_rep8_n115000_d5_corr65_NA25","PbP.Hybrid",  100,False,"calibration", 1.721010e-02,all
+SimMCAR,"SimA_rep8_n115000_d5_corr65_NA25","PbP.Hybrid",  100,"True","calibration", 1.622351e-02,all
+SimMCAR,"SimA_rep8_n115000_d5_corr65_NA25","PbP.Hybrid",  100,False,"running_time_train", 4.000000e-03,all
+SimMCAR,"SimA_rep8_n115000_d5_corr65_NA25","PbP.Hybrid",  100,False,"running_time_pred", 3.600000e-02,all
+SimMCAR,"SimA_rep8_n115000_d5_corr65_NA25","PbP.Hybrid",  500,False,"brier", 2.263065e-01,all
+SimMCAR,"SimA_rep8_n115000_d5_corr65_NA25","PbP.Hybrid",  500,"True","brier", 3.436118e-02,all
+SimMCAR,"SimA_rep8_n115000_d5_corr65_NA25","PbP.Hybrid",  500,False,"misclassification", 3.358667e-01,all
+SimMCAR,"SimA_rep8_n115000_d5_corr65_NA25","PbP.Hybrid",  500,"True","misclassification", 3.493333e-02,all
+SimMCAR,"SimA_rep8_n115000_d5_corr65_NA25","PbP.Hybrid",  500,False,mae_bayes, 1.315289e-01,all
+SimMCAR,"SimA_rep8_n115000_d5_corr65_NA25","PbP.Hybrid",  500,"True",mae_bayes, 1.315289e-01,all
+SimMCAR,"SimA_rep8_n115000_d5_corr65_NA25","PbP.Hybrid",  500,False,"calibration", 1.498605e-02,all
+SimMCAR,"SimA_rep8_n115000_d5_corr65_NA25","PbP.Hybrid",  500,"True","calibration", 1.399946e-02,all
+SimMCAR,"SimA_rep8_n115000_d5_corr65_NA25","PbP.Hybrid",  500,False,"running_time_train", 1.200000e-02,all
+SimMCAR,"SimA_rep8_n115000_d5_corr65_NA25","PbP.Hybrid",  500,False,"running_time_pred", 3.300000e-02,all
+SimMCAR,"SimA_rep8_n115000_d5_corr65_NA25","PbP.Hybrid", 1000,False,"brier", 2.166091e-01,all
+SimMCAR,"SimA_rep8_n115000_d5_corr65_NA25","PbP.Hybrid", 1000,"True","brier", 2.466382e-02,all
+SimMCAR,"SimA_rep8_n115000_d5_corr65_NA25","PbP.Hybrid", 1000,False,"misclassification", 3.236667e-01,all
+SimMCAR,"SimA_rep8_n115000_d5_corr65_NA25","PbP.Hybrid", 1000,"True","misclassification", 2.273333e-02,all
+SimMCAR,"SimA_rep8_n115000_d5_corr65_NA25","PbP.Hybrid", 1000,False,mae_bayes, 1.123340e-01,all
+SimMCAR,"SimA_rep8_n115000_d5_corr65_NA25","PbP.Hybrid", 1000,"True",mae_bayes, 1.123340e-01,all
+SimMCAR,"SimA_rep8_n115000_d5_corr65_NA25","PbP.Hybrid", 1000,False,"calibration", 9.526012e-03,all
+SimMCAR,"SimA_rep8_n115000_d5_corr65_NA25","PbP.Hybrid", 1000,"True","calibration", 8.539420e-03,all
+SimMCAR,"SimA_rep8_n115000_d5_corr65_NA25","PbP.Hybrid", 1000,False,"running_time_train", 2.300000e-02,all
+SimMCAR,"SimA_rep8_n115000_d5_corr65_NA25","PbP.Hybrid", 1000,False,"running_time_pred", 3.300000e-02,all
+SimMCAR,"SimA_rep8_n115000_d5_corr65_NA25","PbP.Hybrid", 5000,False,"brier", 1.952718e-01,all
+SimMCAR,"SimA_rep8_n115000_d5_corr65_NA25","PbP.Hybrid", 5000,"True","brier", 3.326480e-03,all
+SimMCAR,"SimA_rep8_n115000_d5_corr65_NA25","PbP.Hybrid", 5000,False,"misclassification", 3.067333e-01,all
+SimMCAR,"SimA_rep8_n115000_d5_corr65_NA25","PbP.Hybrid", 5000,"True","misclassification", 5.800000e-03,all
+SimMCAR,"SimA_rep8_n115000_d5_corr65_NA25","PbP.Hybrid", 5000,False,mae_bayes, 4.464085e-02,all
+SimMCAR,"SimA_rep8_n115000_d5_corr65_NA25","PbP.Hybrid", 5000,"True",mae_bayes, 4.464085e-02,all
+SimMCAR,"SimA_rep8_n115000_d5_corr65_NA25","PbP.Hybrid", 5000,False,"calibration", 1.178058e-03,all
+SimMCAR,"SimA_rep8_n115000_d5_corr65_NA25","PbP.Hybrid", 5000,"True","calibration", 1.914652e-04,all
+SimMCAR,"SimA_rep8_n115000_d5_corr65_NA25","PbP.Hybrid", 5000,False,"running_time_train", 4.000000e-02,all
+SimMCAR,"SimA_rep8_n115000_d5_corr65_NA25","PbP.Hybrid", 5000,False,"running_time_pred", 4.000000e-02,all
+SimMCAR,"SimA_rep8_n115000_d5_corr65_NA25","PbP.Hybrid",10000,False,"brier", 1.936536e-01,all
+SimMCAR,"SimA_rep8_n115000_d5_corr65_NA25","PbP.Hybrid",10000,"True","brier", 1.708363e-03,all
+SimMCAR,"SimA_rep8_n115000_d5_corr65_NA25","PbP.Hybrid",10000,False,"misclassification", 3.032667e-01,all
+SimMCAR,"SimA_rep8_n115000_d5_corr65_NA25","PbP.Hybrid",10000,"True","misclassification", 2.333333e-03,all
+SimMCAR,"SimA_rep8_n115000_d5_corr65_NA25","PbP.Hybrid",10000,False,mae_bayes, 3.321722e-02,all
+SimMCAR,"SimA_rep8_n115000_d5_corr65_NA25","PbP.Hybrid",10000,"True",mae_bayes, 3.321722e-02,all
+SimMCAR,"SimA_rep8_n115000_d5_corr65_NA25","PbP.Hybrid",10000,False,"calibration", 1.128161e-03,all
+SimMCAR,"SimA_rep8_n115000_d5_corr65_NA25","PbP.Hybrid",10000,"True","calibration", 1.415689e-04,all
+SimMCAR,"SimA_rep8_n115000_d5_corr65_NA25","PbP.Hybrid",10000,False,"running_time_train", 1.310000e-01,all
+SimMCAR,"SimA_rep8_n115000_d5_corr65_NA25","PbP.Hybrid",10000,False,"running_time_pred", 3.600000e-02,all
+SimMCAR,"SimA_rep8_n115000_d5_corr65_NA25","PbP.Hybrid",50000,False,"brier", 1.920339e-01,all
+SimMCAR,"SimA_rep8_n115000_d5_corr65_NA25","PbP.Hybrid",50000,"True","brier", 8.862164e-05,all
+SimMCAR,"SimA_rep8_n115000_d5_corr65_NA25","PbP.Hybrid",50000,False,"misclassification", 3.007333e-01,all
+SimMCAR,"SimA_rep8_n115000_d5_corr65_NA25","PbP.Hybrid",50000,"True","misclassification",-2.000000e-04,all
+SimMCAR,"SimA_rep8_n115000_d5_corr65_NA25","PbP.Hybrid",50000,False,mae_bayes, 1.386117e-02,all
+SimMCAR,"SimA_rep8_n115000_d5_corr65_NA25","PbP.Hybrid",50000,"True",mae_bayes, 1.386117e-02,all
+SimMCAR,"SimA_rep8_n115000_d5_corr65_NA25","PbP.Hybrid",50000,False,"calibration", 1.013248e-03,all
+SimMCAR,"SimA_rep8_n115000_d5_corr65_NA25","PbP.Hybrid",50000,"True","calibration", 2.665554e-05,all
+SimMCAR,"SimA_rep8_n115000_d5_corr65_NA25","PbP.Hybrid",50000,False,"running_time_train", 2.370000e-01,all
+SimMCAR,"SimA_rep8_n115000_d5_corr65_NA25","PbP.Hybrid",50000,False,"running_time_pred", 3.600000e-02,all
+SimMCAR,"SimA_rep9_n115000_d5_corr65_NA25","PbP.Hybrid",  100,False,"brier", 2.172476e-01,all
+SimMCAR,"SimA_rep9_n115000_d5_corr65_NA25","PbP.Hybrid",  100,"True","brier", 2.387424e-02,all
+SimMCAR,"SimA_rep9_n115000_d5_corr65_NA25","PbP.Hybrid",  100,False,"misclassification", 3.500000e-01,all
+SimMCAR,"SimA_rep9_n115000_d5_corr65_NA25","PbP.Hybrid",  100,"True","misclassification", 4.806667e-02,all
+SimMCAR,"SimA_rep9_n115000_d5_corr65_NA25","PbP.Hybrid",  100,False,mae_bayes, 1.155340e-01,all
+SimMCAR,"SimA_rep9_n115000_d5_corr65_NA25","PbP.Hybrid",  100,"True",mae_bayes, 1.155340e-01,all
+SimMCAR,"SimA_rep9_n115000_d5_corr65_NA25","PbP.Hybrid",  100,False,"calibration", 1.717466e-03,all
+SimMCAR,"SimA_rep9_n115000_d5_corr65_NA25","PbP.Hybrid",  100,"True","calibration", 5.579259e-04,all
+SimMCAR,"SimA_rep9_n115000_d5_corr65_NA25","PbP.Hybrid",  100,False,"running_time_train", 4.000000e-03,all
+SimMCAR,"SimA_rep9_n115000_d5_corr65_NA25","PbP.Hybrid",  100,False,"running_time_pred", 3.000000e-03,all
+SimMCAR,"SimA_rep9_n115000_d5_corr65_NA25","PbP.Hybrid",  500,False,"brier", 2.266264e-01,all
+SimMCAR,"SimA_rep9_n115000_d5_corr65_NA25","PbP.Hybrid",  500,"True","brier", 3.325311e-02,all
+SimMCAR,"SimA_rep9_n115000_d5_corr65_NA25","PbP.Hybrid",  500,False,"misclassification", 3.457333e-01,all
+SimMCAR,"SimA_rep9_n115000_d5_corr65_NA25","PbP.Hybrid",  500,"True","misclassification", 4.380000e-02,all
+SimMCAR,"SimA_rep9_n115000_d5_corr65_NA25","PbP.Hybrid",  500,False,mae_bayes, 1.370160e-01,all
+SimMCAR,"SimA_rep9_n115000_d5_corr65_NA25","PbP.Hybrid",  500,"True",mae_bayes, 1.370160e-01,all
+SimMCAR,"SimA_rep9_n115000_d5_corr65_NA25","PbP.Hybrid",  500,False,"calibration", 1.293092e-02,all
+SimMCAR,"SimA_rep9_n115000_d5_corr65_NA25","PbP.Hybrid",  500,"True","calibration", 1.177138e-02,all
+SimMCAR,"SimA_rep9_n115000_d5_corr65_NA25","PbP.Hybrid",  500,False,"running_time_train", 1.300000e-02,all
+SimMCAR,"SimA_rep9_n115000_d5_corr65_NA25","PbP.Hybrid",  500,False,"running_time_pred", 3.600000e-02,all
+SimMCAR,"SimA_rep9_n115000_d5_corr65_NA25","PbP.Hybrid", 1000,False,"brier", 2.175896e-01,all
+SimMCAR,"SimA_rep9_n115000_d5_corr65_NA25","PbP.Hybrid", 1000,"True","brier", 2.421632e-02,all
+SimMCAR,"SimA_rep9_n115000_d5_corr65_NA25","PbP.Hybrid", 1000,False,"misclassification", 3.350000e-01,all
+SimMCAR,"SimA_rep9_n115000_d5_corr65_NA25","PbP.Hybrid", 1000,"True","misclassification", 3.306667e-02,all
+SimMCAR,"SimA_rep9_n115000_d5_corr65_NA25","PbP.Hybrid", 1000,False,mae_bayes, 1.103617e-01,all
+SimMCAR,"SimA_rep9_n115000_d5_corr65_NA25","PbP.Hybrid", 1000,"True",mae_bayes, 1.103617e-01,all
+SimMCAR,"SimA_rep9_n115000_d5_corr65_NA25","PbP.Hybrid", 1000,False,"calibration", 7.242804e-03,all
+SimMCAR,"SimA_rep9_n115000_d5_corr65_NA25","PbP.Hybrid", 1000,"True","calibration", 6.083263e-03,all
+SimMCAR,"SimA_rep9_n115000_d5_corr65_NA25","PbP.Hybrid", 1000,False,"running_time_train", 1.900000e-02,all
+SimMCAR,"SimA_rep9_n115000_d5_corr65_NA25","PbP.Hybrid", 1000,False,"running_time_pred", 3.700000e-02,all
+SimMCAR,"SimA_rep9_n115000_d5_corr65_NA25","PbP.Hybrid", 5000,False,"brier", 1.988961e-01,all
+SimMCAR,"SimA_rep9_n115000_d5_corr65_NA25","PbP.Hybrid", 5000,"True","brier", 5.522739e-03,all
+SimMCAR,"SimA_rep9_n115000_d5_corr65_NA25","PbP.Hybrid", 5000,False,"misclassification", 3.118667e-01,all
+SimMCAR,"SimA_rep9_n115000_d5_corr65_NA25","PbP.Hybrid", 5000,"True","misclassification", 9.933333e-03,all
+SimMCAR,"SimA_rep9_n115000_d5_corr65_NA25","PbP.Hybrid", 5000,False,mae_bayes, 5.151378e-02,all
+SimMCAR,"SimA_rep9_n115000_d5_corr65_NA25","PbP.Hybrid", 5000,"True",mae_bayes, 5.151378e-02,all
+SimMCAR,"SimA_rep9_n115000_d5_corr65_NA25","PbP.Hybrid", 5000,False,"calibration", 1.686325e-03,all
+SimMCAR,"SimA_rep9_n115000_d5_corr65_NA25","PbP.Hybrid", 5000,"True","calibration", 5.267845e-04,all
+SimMCAR,"SimA_rep9_n115000_d5_corr65_NA25","PbP.Hybrid", 5000,False,"running_time_train", 3.900000e-02,all
+SimMCAR,"SimA_rep9_n115000_d5_corr65_NA25","PbP.Hybrid", 5000,False,"running_time_pred", 4.300000e-02,all
+SimMCAR,"SimA_rep9_n115000_d5_corr65_NA25","PbP.Hybrid",10000,False,"brier", 1.960246e-01,all
+SimMCAR,"SimA_rep9_n115000_d5_corr65_NA25","PbP.Hybrid",10000,"True","brier", 2.651312e-03,all
+SimMCAR,"SimA_rep9_n115000_d5_corr65_NA25","PbP.Hybrid",10000,False,"misclassification", 3.062000e-01,all
+SimMCAR,"SimA_rep9_n115000_d5_corr65_NA25","PbP.Hybrid",10000,"True","misclassification", 4.266667e-03,all
+SimMCAR,"SimA_rep9_n115000_d5_corr65_NA25","PbP.Hybrid",10000,False,mae_bayes, 3.609834e-02,all
+SimMCAR,"SimA_rep9_n115000_d5_corr65_NA25","PbP.Hybrid",10000,"True",mae_bayes, 3.609834e-02,all
+SimMCAR,"SimA_rep9_n115000_d5_corr65_NA25","PbP.Hybrid",10000,False,"calibration", 1.123624e-03,all
+SimMCAR,"SimA_rep9_n115000_d5_corr65_NA25","PbP.Hybrid",10000,"True","calibration",-3.591652e-05,all
+SimMCAR,"SimA_rep9_n115000_d5_corr65_NA25","PbP.Hybrid",10000,False,"running_time_train", 6.300000e-02,all
+SimMCAR,"SimA_rep9_n115000_d5_corr65_NA25","PbP.Hybrid",10000,False,"running_time_pred", 4.300000e-02,all
+SimMCAR,"SimA_rep9_n115000_d5_corr65_NA25","PbP.Hybrid",50000,False,"brier", 1.940376e-01,all
+SimMCAR,"SimA_rep9_n115000_d5_corr65_NA25","PbP.Hybrid",50000,"True","brier", 6.642569e-04,all
+SimMCAR,"SimA_rep9_n115000_d5_corr65_NA25","PbP.Hybrid",50000,False,"misclassification", 3.027333e-01,all
+SimMCAR,"SimA_rep9_n115000_d5_corr65_NA25","PbP.Hybrid",50000,"True","misclassification", 8.000000e-04,all
+SimMCAR,"SimA_rep9_n115000_d5_corr65_NA25","PbP.Hybrid",50000,False,mae_bayes, 1.610358e-02,all
+SimMCAR,"SimA_rep9_n115000_d5_corr65_NA25","PbP.Hybrid",50000,"True",mae_bayes, 1.610358e-02,all
+SimMCAR,"SimA_rep9_n115000_d5_corr65_NA25","PbP.Hybrid",50000,False,"calibration", 1.166450e-03,all
+SimMCAR,"SimA_rep9_n115000_d5_corr65_NA25","PbP.Hybrid",50000,"True","calibration", 6.909836e-06,all
+SimMCAR,"SimA_rep9_n115000_d5_corr65_NA25","PbP.Hybrid",50000,False,"running_time_train", 2.210000e-01,all
+SimMCAR,"SimA_rep9_n115000_d5_corr65_NA25","PbP.Hybrid",50000,False,"running_time_pred", 3.600000e-02,all
