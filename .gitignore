@@ -36,13 +36,21 @@ data/SimMNARBIG/*/
 !data/SimNL/*
 data/SimNL/*/
 
+real_datasets_results/checkpoints/
+real_datasets_results/splits/
 real_datasets_results/preds/*
 /real_datasets_results/hybrid*/datasets/*.rds
+**/pred_data/
+**/preds/
+**/preds_*/
+**/hybrid*/datasets/*.rds
 tabzilla/tabzilla_real_datasets_results/preds/*
 tabzilla/tabzilla_real_datasets_results/preds_backup_before_minobs/*
 tabzilla/tabzilla_datasets_discard/*
 tabzilla/tabzilla_datasets_too_big/*
 tabzilla/tabzilla_APSFailure_results/*
+
+temp_results/
 
 .DS_Store
 .ignore
