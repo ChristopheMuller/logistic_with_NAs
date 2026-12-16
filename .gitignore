@@ -44,11 +44,8 @@ real_datasets_results/preds/*
 **/preds/
 **/preds_*/
 **/hybrid*/datasets/*.rds
-tabzilla/tabzilla_real_datasets_results/preds/*
-tabzilla/tabzilla_real_datasets_results/preds_backup_before_minobs/*
-tabzilla/tabzilla_datasets_discard/*
-tabzilla/tabzilla_datasets_too_big/*
-tabzilla/tabzilla_APSFailure_results/*
+real_datasets/tabzilla/discard/
+real_datasets/tabzilla/too_big/
 
 temp_results/
 
