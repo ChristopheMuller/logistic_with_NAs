@@ -115,12 +115,20 @@ create_method_object <- function(key) {
     "05.IMP.M" = ConstantImputationLogisticRegression$new(name="05.IMP.M", fill_value=0.5, mask=TRUE),
 
     "PbP" = RegLogPatByPat$new(name="PbP"),
+    "PbP.Hybrid" = RegLogPatByPatHybrid$new(name="PbP.Hybrid", k=3),
     "PbP.MinObs" = RegLogPatByPatMinObservation$new(name="PbP.MinObs"),
     "PbP.Reg" = RegLogPatByPatRegularized$new(name="PbP.Reg"),
     
     "CC" = CompleteCase$new(name="CC"),
 
-    stop("Unknown method key: ", key)
+    {
+      if (grepl("^PbP\\.Hybrid\\.k[0-9.]+$", key)) {
+        k_val <- as.numeric(sub("^PbP\\.Hybrid\\.k", "", key))
+        RegLogPatByPatHybrid$new(name=key, k=k_val)
+      } else {
+        stop("Unknown method key: ", key)
+      }
+    }
   )
 }
 

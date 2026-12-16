@@ -1186,6 +1186,212 @@ RegLogPatByPatMinObservationPreDefined <- R6::R6Class("RegLogPatByPatMinObservat
         )
 )
 
+RegLogPatByPatHybrid <- R6::R6Class("RegLogPatByPatHybrid",
+  inherit = ImputationMethod,
+  public = list(
+    k = 3,
+    default_prob = NULL,
+    feature_names = NULL,
+    factor_levels = NULL,
+    pooled_imputation = NULL,
+    pooled_keep = NULL,
+    pooled_model = NULL,
+    specialists = NULL,
+    last_coverage = NA_real_,
+
+    initialize = function(name = "PbP.Hybrid", k = 3) {
+      super$initialize(name)
+      self$can_predict = TRUE
+      self$return_beta = FALSE
+      self$k = k
+      self$specialists = list()
+    },
+
+    prepare_frame = function(X, is_train = FALSE) {
+      df <- as.data.frame(X, stringsAsFactors = FALSE)
+      if (is_train) {
+        self$feature_names <- paste0("feature_", seq_len(ncol(df)))
+        self$factor_levels <- list()
+      }
+      names(df) <- self$feature_names
+      for (col_name in self$feature_names) {
+        col <- df[[col_name]]
+        if (is_train) {
+          if (is.character(col) || is.factor(col)) {
+            vals <- as.character(col)
+            lv <- sort(unique(vals[!is.na(vals)]))
+            self$factor_levels[[col_name]] <- lv
+            df[[col_name]] <- factor(vals, levels = lv)
+          }
+        } else if (!is.null(self$factor_levels[[col_name]])) {
+          df[[col_name]] <- factor(as.character(col), levels = self$factor_levels[[col_name]])
+        }
+      }
+      df
+    },
+
+    fit = function(X, M, y, X_test = NULL, M_test = NULL) {
+      y_vec <- as.numeric(y)
+      self$default_prob <- mean(y_vec, na.rm = TRUE)
+      M_mat <- matrix(as.logical(as.matrix(M)), nrow = nrow(as.data.frame(X)), ncol = ncol(as.data.frame(X)))
+      X_df <- self$prepare_frame(X, is_train = TRUE)
+      for (j in seq_len(ncol(X_df))) {
+        if (any(M_mat[, j])) {
+          X_df[[j]][M_mat[, j]] <- NA
+        }
+      }
+
+      X_pool <- X_df
+      self$pooled_imputation <- list()
+      dropped <- character()
+      for (col_name in names(X_pool)) {
+        col <- X_pool[[col_name]]
+        known <- col[!is.na(col)]
+        if (!length(known)) {
+          dropped <- c(dropped, col_name)
+          next
+        }
+        if (is.numeric(col)) {
+          val <- mean(known)
+        } else {
+          vals <- sort(unique(known))
+          val <- vals[which.max(tabulate(match(known, vals)))]
+        }
+        self$pooled_imputation[[col_name]] <- val
+        if (any(is.na(col))) {
+          X_pool[[col_name]][is.na(col)] <- val
+        }
+        if (length(unique(X_pool[[col_name]])) <= 1L) {
+          dropped <- c(dropped, col_name)
+        }
+      }
+      self$pooled_keep <- setdiff(names(X_pool), dropped)
+      pool_train <- droplevels(X_pool[, self$pooled_keep, drop = FALSE])
+      self$pooled_model <- tryCatch(
+        suppressWarnings(
+          if (ncol(pool_train)) {
+            glm(.outcome ~ ., data = cbind(pool_train, .outcome = y_vec), family = binomial())
+          } else {
+            glm(.outcome ~ 1, data = data.frame(.outcome = y_vec), family = binomial())
+          }
+        ),
+        error = function(e) NULL
+      )
+
+      self$specialists <- list()
+      if (!is.infinite(self$k)) {
+        pattern_keys <- apply(M_mat, 1L, function(r) paste(as.integer(r), collapse = "_"))
+        for (key in unique(pattern_keys)) {
+          tr <- which(pattern_keys == key)
+          observed <- !M_mat[tr[1L], ]
+          if (!any(observed)) next
+          yp <- y_vec[tr]
+          if (length(unique(yp)) < 2L) next
+          xp <- X_df[tr, observed, drop = FALSE]
+          keep <- vapply(xp, function(z) length(unique(z[!is.na(z)])) > 1L, logical(1))
+          xp <- droplevels(xp[, keep, drop = FALSE])
+          p_m <- tryCatch(
+            if (ncol(xp)) ncol(model.matrix(~ ., xp)) else 1L,
+            error = function(e) NA_integer_
+          )
+          if (is.na(p_m)) next
+          ratio <- length(tr) / p_m
+          if (ratio < self$k) next
+          fit_m <- tryCatch(
+            suppressWarnings(
+              if (ncol(xp)) {
+                glm(.outcome ~ ., data = cbind(xp, .outcome = yp), family = binomial())
+              } else {
+                glm(.outcome ~ 1, data = data.frame(.outcome = yp), family = binomial())
+              }
+            ),
+            error = function(e) NULL
+          )
+          if (!is.null(fit_m)) {
+            self$specialists[[key]] <- list(
+              model = fit_m,
+              cols = names(xp),
+              p_m = p_m,
+              n_m = length(tr),
+              ratio = ratio
+            )
+          }
+        }
+      }
+      TRUE
+    },
+
+    predict_probs = function(X_new, M_new) {
+      X_raw <- as.data.frame(X_new, stringsAsFactors = FALSE)
+      n_new <- nrow(X_raw)
+      M_mat <- matrix(as.logical(as.matrix(M_new)), nrow = n_new, ncol = ncol(X_raw))
+      X_df <- self$prepare_frame(X_new, is_train = FALSE)
+      for (j in seq_len(ncol(X_df))) {
+        if (any(M_mat[, j])) {
+          X_df[[j]][M_mat[, j]] <- NA
+        }
+      }
+
+      X_pool <- X_df
+      for (col_name in self$pooled_keep) {
+        if (any(is.na(X_pool[[col_name]]))) {
+          X_pool[[col_name]][is.na(X_pool[[col_name]])] <- self$pooled_imputation[[col_name]]
+        }
+      }
+      pool_test <- X_pool[, self$pooled_keep, drop = FALSE]
+      pooled_probs <- if (is.null(self$pooled_model)) {
+        rep(self$default_prob, n_new)
+      } else {
+        tryCatch(
+          as.numeric(suppressWarnings(predict(self$pooled_model, newdata = pool_test, type = "response", na.action = na.pass))),
+          error = function(e) rep(self$default_prob, n_new)
+        )
+      }
+      bad_pool <- !is.finite(pooled_probs)
+      if (any(bad_pool)) {
+        pooled_probs[bad_pool] <- self$default_prob
+      }
+
+      preds <- pooled_probs
+      used_spec <- rep(FALSE, n_new)
+      if (!is.infinite(self$k) && length(self$specialists)) {
+        pattern_keys <- apply(M_mat, 1L, function(r) paste(as.integer(r), collapse = "_"))
+        for (key in unique(pattern_keys)) {
+          spec <- self$specialists[[key]]
+          if (is.null(spec)) next
+          te <- which(pattern_keys == key)
+          x_sub <- X_df[te, spec$cols, drop = FALSE]
+          if (!is.null(spec$model$xlevels)) {
+            for (var_name in names(spec$model$xlevels)) {
+              if (var_name %in% names(x_sub)) {
+                known_levels <- spec$model$xlevels[[var_name]]
+                vals <- as.character(x_sub[[var_name]])
+                vals[!(vals %in% known_levels)] <- NA_character_
+                x_sub[[var_name]] <- factor(vals, levels = known_levels)
+              }
+            }
+          }
+          spec_probs <- tryCatch(
+            as.numeric(suppressWarnings(predict(spec$model, newdata = x_sub, type = "response", na.action = na.pass))),
+            error = function(e) rep(NA_real_, length(te))
+          )
+          ok <- is.finite(spec_probs)
+          if (any(ok)) {
+            preds[te[ok]] <- spec_probs[ok]
+            used_spec[te[ok]] <- TRUE
+          }
+        }
+      }
+      self$last_coverage <- mean(used_spec)
+      preds
+    },
+
+    return_params = function() {
+      if (!self$return_beta) return(NULL)
+    }
+  )
+)
+
 
 
 

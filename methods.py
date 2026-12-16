@@ -565,3 +565,124 @@ class SAEM_python(Classification):
     def return_params(self):
         return [self.model.coef_.ravel()[1:].tolist(), self.model.coef_.ravel()[0].ravel().tolist()]
 
+
+class RegLogPatByPatHybrid(Classification):
+    def __init__(self, name="PbP.Hybrid", k=3.0):
+        super().__init__(name)
+        self.k = float(k)
+        self.can_predict = True
+        self.return_beta = False
+        self.default_prob = 0.5
+        self.mean_cols = None
+        self.pooled_keep = None
+        self.pooled_reg = None
+        self.specialists = {}
+        self.last_coverage = np.nan
+
+    def fit(self, X, M, y):
+        X_arr = np.asarray(X, dtype=float)
+        M_arr = np.asarray(M, dtype=int)
+        y_arr = np.asarray(y, dtype=int)
+        self.default_prob = float(np.mean(y_arr))
+
+        Xp = X_arr.copy()
+        Xp[M_arr == 1] = np.nan
+        self.mean_cols = np.nanmean(Xp, axis=0)
+        keep = []
+        for j in range(Xp.shape[1]):
+            if np.isnan(self.mean_cols[j]):
+                continue
+            col = Xp[:, j]
+            col[np.isnan(col)] = self.mean_cols[j]
+            if np.unique(col).size > 1:
+                keep.append(j)
+        self.pooled_keep = np.asarray(keep, dtype=int)
+        self.pooled_reg = None
+        if self.pooled_keep.size > 0 and np.unique(y_arr).size == 2:
+            try:
+                self.pooled_reg = LogisticRegression(penalty=None, max_iter=1000).fit(
+                    Xp[:, self.pooled_keep], y_arr
+                )
+            except Exception:
+                self.pooled_reg = None
+
+        self.specialists = {}
+        if not np.isinf(self.k):
+            keys = [tuple(row.tolist()) for row in M_arr]
+            by_key = {}
+            for idx, key in enumerate(keys):
+                by_key.setdefault(key, []).append(idx)
+            for key, idxs in by_key.items():
+                obs_cols = np.where(np.asarray(key) == 0)[0]
+                if obs_cols.size == 0:
+                    continue
+                yp = y_arr[idxs]
+                if np.unique(yp).size < 2:
+                    continue
+                X_sub = X_arr[np.ix_(idxs, obs_cols)]
+                active = np.array([np.unique(X_sub[:, c]).size > 1 for c in range(X_sub.shape[1])], dtype=bool)
+                active_cols = obs_cols[active]
+                p_m = int(active_cols.size + 1)
+                if len(idxs) / p_m < self.k:
+                    continue
+                if active_cols.size == 0:
+                    self.specialists[key] = (None, active_cols, float(np.mean(yp)))
+                else:
+                    try:
+                        reg = LogisticRegression(penalty=None, max_iter=1000).fit(
+                            X_arr[np.ix_(idxs, active_cols)], yp
+                        )
+                        self.specialists[key] = (reg, active_cols, None)
+                    except Exception:
+                        continue
+
+    def predict_probs(self, X, M):
+        X_arr = np.asarray(X, dtype=float)
+        M_arr = np.asarray(M, dtype=int)
+        n = X_arr.shape[0]
+        Xp = X_arr.copy()
+        Xp[M_arr == 1] = np.nan
+        for j in self.pooled_keep:
+            mask_na = np.isnan(Xp[:, j])
+            if np.any(mask_na):
+                Xp[mask_na, j] = self.mean_cols[j]
+        if self.pooled_reg is not None and self.pooled_keep.size > 0:
+            try:
+                pooled_probs = self.pooled_reg.predict_proba(Xp[:, self.pooled_keep])[:, 1]
+            except Exception:
+                pooled_probs = np.full(n, self.default_prob, dtype=float)
+        else:
+            pooled_probs = np.full(n, self.default_prob, dtype=float)
+        bad_pool = ~np.isfinite(pooled_probs)
+        if np.any(bad_pool):
+            pooled_probs[bad_pool] = self.default_prob
+
+        preds = pooled_probs.copy()
+        used = np.zeros(n, dtype=bool)
+        if not np.isinf(self.k) and self.specialists:
+            keys = [tuple(row.tolist()) for row in M_arr]
+            by_key = {}
+            for idx, key in enumerate(keys):
+                by_key.setdefault(key, []).append(idx)
+            for key, idxs in by_key.items():
+                if key not in self.specialists:
+                    continue
+                reg, active_cols, const_prob = self.specialists[key]
+                if const_prob is not None:
+                    preds[idxs] = const_prob
+                    used[idxs] = True
+                else:
+                    try:
+                        p_spec = reg.predict_proba(X_arr[np.ix_(idxs, active_cols)])[:, 1]
+                        ok = np.isfinite(p_spec)
+                        idx_arr = np.asarray(idxs, dtype=int)
+                        preds[idx_arr[ok]] = p_spec[ok]
+                        used[idx_arr[ok]] = True
+                    except Exception:
+                        continue
+        self.last_coverage = float(np.mean(used))
+        return preds
+
+    def predict(self, X, M):
+        return (self.predict_probs(X, M) >= 0.5).astype(int)
+
