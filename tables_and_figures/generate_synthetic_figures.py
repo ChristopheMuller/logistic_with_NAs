@@ -1,3 +1,4 @@
+import argparse
 import os
 import sys
 import tempfile
@@ -44,52 +45,68 @@ COMMON_GROUPS = {
     ],
 }
 
-SELECTED_MCAR_STYLE = [
-    "CC",
-    "PbP.Fixed",
-    "PbP.Hybrid",
-    "Mean.IMP.M",
-    "SAEM.NoReg",
-    "MICE.100.IMP",
-    "MICE.100.Y.IMP",
-    "MICE.RF.10.IMP",
-    "MICE.RF.10.Y.IMP",
-]
 
-SELECTED_MNAR_STYLE = [
-    "CC",
-    "PbP.Fixed",
-    "PbP.Hybrid",
-    "Mean.IMP.M",
-    "SAEM.NoReg",
-    "MICE.100.Y.IMP.M",
-    "MICE.100.Y.M.IMP.M",
-    "MICE.RF.10.Y.IMP.M",
-    "MICE.RF.10.Y.M.IMP.M",
-]
-
-SELECTED_NLMNAR_STYLE = [
-    "CC",
-    "PbP.Fixed",
-    "PbP.Hybrid",
-    "Mean.IMP.M",
-    "SAEM.NoReg",
-    "MICE.100.Y.IMP.M",
-    "MICE.100.Y.M.IMP.M",
-    "MICE.RF.10.Y.IMP.M",
-    "MICE.RF.10.Y.M.IMP.M",
-]
+def parse_args():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--hybrid-method", default="PbP.Hybrid.k5")
+    parser.add_argument("--out-suffix", default="")
+    return parser.parse_args()
 
 
-def load_score_matrix(exp):
+def get_method_cfg(method):
+    if method in methods_config:
+        return methods_config[method]
+    if method.startswith("PbP.Hybrid"):
+        return methods_config["PbP.Hybrid"]
+    return None
+
+
+def build_selected_lists(hybrid_method):
+    selected_mcar = [
+        "CC",
+        "PbP.Fixed",
+        hybrid_method,
+        "Mean.IMP.M",
+        "SAEM.NoReg",
+        "MICE.100.IMP",
+        "MICE.100.Y.IMP",
+        "MICE.RF.10.IMP",
+        "MICE.RF.10.Y.IMP",
+    ]
+    selected_mnar = [
+        "CC",
+        "PbP.Fixed",
+        hybrid_method,
+        "Mean.IMP.M",
+        "SAEM.NoReg",
+        "MICE.100.Y.IMP.M",
+        "MICE.100.Y.M.IMP.M",
+        "MICE.RF.10.Y.IMP.M",
+        "MICE.RF.10.Y.M.IMP.M",
+    ]
+    selected_nlmnar = list(selected_mnar)
+    per_pat_mcar = [
+        "Mean.IMP.M", "PbP.Fixed", hybrid_method, "SAEM.NoReg",
+        "MICE.100.IMP", "MICE.100.Y.IMP", "MICE.RF.10.IMP", "MICE.RF.10.Y.IMP",
+    ]
+    per_pat_mnar = [
+        "Mean.IMP.M", "PbP.Fixed", hybrid_method, "SAEM.NoReg",
+        "MICE.100.Y.IMP.M", "MICE.100.Y.M.IMP.M", "MICE.RF.10.Y.IMP.M", "MICE.RF.10.Y.M.IMP.M",
+    ]
+    return selected_mcar, selected_mnar, selected_nlmnar, per_pat_mcar, per_pat_mnar
+
+
+def load_score_matrix(exp, required_method=None):
     df = pd.read_csv(ROOT / "data" / exp / "score_matrix.csv", low_memory=False)
     df["bayes_adj_norm"] = df["bayes_adj"].astype(str).str.strip().str.lower() == "true"
     df["n_train"] = pd.to_numeric(df["n_train"], errors="coerce").round().astype("Int64")
+    if required_method is not None and required_method not in set(df["method"].dropna()):
+        raise ValueError(f"Method '{required_method}' not found in data/{exp}/score_matrix.csv")
     return df
 
 
-def plot_selected_single(exp, methods_sel, ylimsmax, legend_ax_idx):
-    score_matrix = load_score_matrix(exp)
+def plot_selected_single(exp, methods_sel, ylimsmax, legend_ax_idx, hybrid_method, out_suffix=""):
+    score_matrix = load_score_matrix(exp, required_method=hybrid_method)
     score_matrix = score_matrix[score_matrix["filter"] == "all"].copy()
     ylimsmin = calculate_ymin_for_R_proportion(0.03, ylimsmax)
     ylims = [(ylimsmin[i], ylimsmax[i]) for i in range(len(ylimsmax))]
@@ -108,7 +125,7 @@ def plot_selected_single(exp, methods_sel, ylimsmax, legend_ax_idx):
         grp["se"] = grp["sd"] / np.sqrt(grp["count"])
 
         for method in methods_sel:
-            cfg = methods_config[method]
+            cfg = get_method_cfg(method)
             m_df = grp[grp["method"] == method].sort_values("n_train")
             axes[i].plot(
                 m_df["n_train"], m_df["mean"], label=cfg["label"],
@@ -133,14 +150,14 @@ def plot_selected_single(exp, methods_sel, ylimsmax, legend_ax_idx):
     plt.tight_layout()
     out_dir = ROOT / "tables_and_figures" / exp
     out_dir.mkdir(parents=True, exist_ok=True)
-    pdf_path = out_dir / f"{exp}_4_metrics_Selected_Procedures.pdf"
+    pdf_path = out_dir / f"{exp}_4_metrics_Selected_Procedures{out_suffix}.pdf"
     fig.savefig(pdf_path, bbox_inches="tight", pad_inches=0.1)
     plt.close(fig)
     print(f"Saved {pdf_path}")
 
 
-def plot_all_grid(exp, selected_methods, ylimsmax):
-    score_matrix = load_score_matrix(exp)
+def plot_all_grid(exp, selected_methods, ylimsmax, hybrid_method, out_suffix=""):
+    score_matrix = load_score_matrix(exp, required_method=hybrid_method)
     score_matrix = score_matrix[score_matrix["filter"] == "all"].copy()
     method_groups = dict(COMMON_GROUPS)
     method_groups["Selected Methods"] = selected_methods
@@ -177,9 +194,9 @@ def plot_all_grid(exp, selected_methods, ylimsmax):
             grp["se"] = grp["sd"] / np.sqrt(grp["count"])
 
             for method in methods_in_group:
-                if method not in methods_config:
+                cfg = get_method_cfg(method)
+                if cfg is None:
                     continue
-                cfg = methods_config[method]
                 m_df = grp[grp["method"] == method].sort_values("n_train")
                 if m_df.empty:
                     continue
@@ -208,8 +225,8 @@ def plot_all_grid(exp, selected_methods, ylimsmax):
         legend_ax = fig.add_subplot(gs[r_idx, num_cols - 1])
         handles, labels = [], []
         for method in methods_in_group:
-            if method in methods_config:
-                cfg = methods_config[method]
+            cfg = get_method_cfg(method)
+            if cfg is not None:
                 handles.append(plt.Line2D([0], [0], color=cfg["color"], linestyle=cfg["linestyle"],
                                           marker=cfg["marker"], markersize=5))
                 labels.append(cfg["label"])
@@ -221,7 +238,7 @@ def plot_all_grid(exp, selected_methods, ylimsmax):
     plt.subplots_adjust(left=0.08, top=0.9, right=0.85, bottom=0.05, wspace=0.21, hspace=0.1)
     out_dir = ROOT / "tables_and_figures" / exp
     out_dir.mkdir(parents=True, exist_ok=True)
-    pdf_path = out_dir / f"{exp}_4_metrics_grid_with_legends_grid.pdf"
+    pdf_path = out_dir / f"{exp}_4_metrics_grid_with_legends_grid{out_suffix}.pdf"
     fig.savefig(pdf_path, bbox_inches="tight", pad_inches=0.1)
     plt.close(fig)
     print(f"Saved {pdf_path}")
@@ -258,10 +275,12 @@ def compute_per_pattern_mae_from_preds(exp, methods_sel, patterns):
     return pd.DataFrame(rows)
 
 
-def plot_per_pattern(exp, methods_sel, patterns, titles, ylim, legend_ax_idx, verify_against_csv=False):
+def plot_per_pattern(exp, methods_sel, patterns, titles, ylim, legend_ax_idx, hybrid_method, verify_against_csv=False, out_suffix=""):
     df = compute_per_pattern_mae_from_preds(exp, methods_sel, patterns)
+    if hybrid_method not in set(df["method"].dropna()):
+        raise ValueError(f"Predictions for '{hybrid_method}' not found in data/{exp}/pred_data/")
     if verify_against_csv:
-        sm = load_score_matrix(exp)
+        sm = load_score_matrix(exp, required_method=hybrid_method)
         sm = sm[
             (sm["metric"] == "mae_bayes")
             & (sm["method"].isin(methods_sel))
@@ -285,7 +304,7 @@ def plot_per_pattern(exp, methods_sel, patterns, titles, ylim, legend_ax_idx, ve
         pat_str = str(pat)
         sub = grp[grp["filter"] == pat_str]
         for method in methods_sel:
-            cfg = methods_config[method]
+            cfg = get_method_cfg(method)
             m_df = sub[sub["method"] == method].sort_values("n_train")
             if m_df.empty:
                 continue
@@ -310,42 +329,38 @@ def plot_per_pattern(exp, methods_sel, patterns, titles, ylim, legend_ax_idx, ve
     plt.tight_layout()
     out_dir = ROOT / "tables_and_figures" / exp
     out_dir.mkdir(parents=True, exist_ok=True)
-    pdf_path = out_dir / f"{exp}_perPattern_mae_bayes.pdf"
+    pdf_path = out_dir / f"{exp}_perPattern_mae_bayes{out_suffix}.pdf"
     fig.savefig(pdf_path, bbox_inches="tight", pad_inches=0.1)
     plt.close(fig)
     print(f"Saved {pdf_path}")
 
 
 def main():
-    plot_selected_single("SimMCAR", SELECTED_MCAR_STYLE, [0.07, 0.23, 0.0175, 0.5], 0)
-    plot_selected_single("SimMNAR", SELECTED_MNAR_STYLE, [0.10, 0.20, 0.007, 0.65], 2)
+    args = parse_args()
+    hybrid_method = args.hybrid_method
+    out_suffix = args.out_suffix
+    selected_mcar, selected_mnar, selected_nlmnar, methods_per_pat_mcar, methods_per_pat_mnar = build_selected_lists(hybrid_method)
 
-    plot_all_grid("SimMCAR", SELECTED_MCAR_STYLE, [0.07, 0.25, 0.0175, 0.5])
-    plot_all_grid("SimMAR", SELECTED_MCAR_STYLE, [0.030, 0.11, 0.008, 0.35])
-    plot_all_grid("SimMNAR", SELECTED_MNAR_STYLE, [0.10, 0.20, 0.009, 0.6])
-    plot_all_grid("SimNL", SELECTED_MCAR_STYLE, [0.10, 0.20, 0.030, 0.85])
-    plot_all_grid("SimNLMNAR", SELECTED_NLMNAR_STYLE, [0.12, 0.22, 0.017, 0.9])
+    plot_selected_single("SimMCAR", selected_mcar, [0.07, 0.23, 0.0175, 0.5], 0, hybrid_method, out_suffix)
+    plot_selected_single("SimMNAR", selected_mnar, [0.10, 0.20, 0.007, 0.65], 2, hybrid_method, out_suffix)
 
-    methods_per_pat_mcar = [
-        "Mean.IMP.M", "PbP.Fixed", "PbP.Hybrid", "SAEM.NoReg",
-        "MICE.100.IMP", "MICE.100.Y.IMP", "MICE.RF.10.IMP", "MICE.RF.10.Y.IMP",
-    ]
-    methods_per_pat_mnar = [
-        "Mean.IMP.M", "PbP.Fixed", "PbP.Hybrid", "SAEM.NoReg",
-        "MICE.100.Y.IMP.M", "MICE.100.Y.M.IMP.M", "MICE.RF.10.Y.IMP.M", "MICE.RF.10.Y.M.IMP.M",
-    ]
+    plot_all_grid("SimMCAR", selected_mcar, [0.07, 0.25, 0.0175, 0.5], hybrid_method, out_suffix)
+    plot_all_grid("SimMAR", selected_mcar, [0.030, 0.11, 0.008, 0.35], hybrid_method, out_suffix)
+    plot_all_grid("SimMNAR", selected_mnar, [0.10, 0.20, 0.009, 0.6], hybrid_method, out_suffix)
+    plot_all_grid("SimNL", selected_mcar, [0.10, 0.20, 0.030, 0.85], hybrid_method, out_suffix)
+    plot_all_grid("SimNLMNAR", selected_nlmnar, [0.12, 0.22, 0.017, 0.9], hybrid_method, out_suffix)
 
     mar_pats = [[0, 0, 1, 0, 0], [0, 0, 0, 1, 0], [0, 0, 0, 0, 1]]
-    plot_per_pattern("SimMAR", methods_per_pat_mcar, mar_pats, [f"M = {p}" for p in mar_pats], (-0.01, 0.22), 0)
+    plot_per_pattern("SimMAR", methods_per_pat_mcar, mar_pats, [f"M = {p}" for p in mar_pats], (-0.01, 0.22), 0, hybrid_method, out_suffix=out_suffix)
 
     mnar_pats = [[1, 0, 0, 0, 0], [0, 1, 0, 0, 0], [0, 0, 1, 0, 0], [0, 0, 0, 1, 0], [0, 0, 0, 0, 1]]
-    plot_per_pattern("SimMNAR", methods_per_pat_mnar, mnar_pats, [f"M = {p}" for p in mnar_pats], (-0.01, 0.22), 1)
+    plot_per_pattern("SimMNAR", methods_per_pat_mnar, mnar_pats, [f"M = {p}" for p in mnar_pats], (-0.01, 0.22), 1, hybrid_method, out_suffix=out_suffix)
 
     nl_titles = [
         "Gaussian missing (X1)", "Gaussian missing (X2)", "Exponential missing (X3)",
         "Cubic missing (X4)", "Non-monotonic missing (X5)",
     ]
-    plot_per_pattern("SimNL", methods_per_pat_mcar, mnar_pats, nl_titles, (-0.01, 0.35), 1, verify_against_csv=True)
+    plot_per_pattern("SimNL", methods_per_pat_mcar, mnar_pats, nl_titles, (-0.01, 0.35), 1, hybrid_method, verify_against_csv=True, out_suffix=out_suffix)
 
 
 if __name__ == "__main__":

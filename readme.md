@@ -166,9 +166,9 @@ Rscript 6B_build_calibration_score.R
 python 6C_score_per_patterns.py
 ```
 
-To run `PbP.Hybrid` (default $k = 3$) and append it safely to an existing synthetic scenario with SHA-256 prefix verification:
+To run `PbP.Hybrid.k5` ($k = 5$, saved alongside `PbP.Hybrid` at $k = 3$) and append it safely to an existing synthetic scenario with SHA-256 prefix verification:
 
 ```sh
-Rscript --vanilla run_synthetic_hybrid.R --exp=SimMCAR --k=3 --apply=false
-Rscript --vanilla run_synthetic_hybrid.R --exp=SimMCAR --k=3 --apply=true
+Rscript --vanilla run_synthetic_hybrid.R --exp=SimMCAR --k=5 --name=PbP.Hybrid.k5 --apply=false
+Rscript --vanilla run_synthetic_hybrid.R --exp=SimMCAR --k=5 --name=PbP.Hybrid.k5 --apply=true
 ```

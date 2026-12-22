@@ -9,13 +9,21 @@ suppressPackageStartupMessages({
   library(tidyr)
 })
 
+args <- commandArgs(trailingOnly = TRUE)
+option <- function(name, default) {
+  hit <- args[startsWith(args, paste0("--", name, "="))]
+  if (length(hit)) sub(paste0("^--", name, "="), "", tail(hit, 1L)) else default
+}
+
+hybrid_method <- option("hybrid-method", "PbP.Hybrid.k5")
+
 sims <- c("SimMCAR", "SimMAR", "SimMNAR", "SimNL", "SimNLMNAR")
 sim_names <- c("MCAR", "MAR", "MNAR", "NL", "NLMNAR")
 train_sizes <- c(100, 50000)
 
 methods_map <- c(
   "PbP.Fixed" = "PbP",
-  "PbP.Hybrid" = "PbP.Hybrid",
+  setNames("PbP.Hybrid", hybrid_method),
   "SAEM.NoReg" = "SAEM",
   "Mean.IMP" = "Mean.IMP",
   "Mean.IMP.M" = "Mean.IMP.M",
@@ -51,6 +59,9 @@ build_table <- function(metric_name, bayes_diff, digits_vec, m_map = methods_map
   for (i in seq_along(sims)) {
     fp <- file.path("data", sims[i], "score_matrix.csv")
     raw <- read_csv(fp, show_col_types = FALSE)
+    if (hybrid_method %in% names(m_map) && !(hybrid_method %in% unique(raw$method))) {
+      stop("Method '", hybrid_method, "' not found in ", fp)
+    }
     sc <- raw %>%
       filter(
         filter == "all",
@@ -71,7 +82,7 @@ build_table <- function(metric_name, bayes_diff, digits_vec, m_map = methods_map
         metric == "running_time_train",
         n_train %in% train_sizes
       ) %>%
-      mutate(score = ifelse(method == "PbP.Hybrid", NA_real_, as.numeric(score))) %>%
+      mutate(score = ifelse(grepl("^PbP\\.Hybrid", method), NA_real_, as.numeric(score))) %>%
       group_by(method, n_train, metric) %>%
       summarise(mean_score = mean(score, na.rm = TRUE), sd_score = sd(score, na.rm = TRUE), .groups = "drop") %>%
       mutate(exp_name = sim_names[i])

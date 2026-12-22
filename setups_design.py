@@ -28,6 +28,7 @@ methods_config = {
 
     "PbP.Fixed": {"label": "PbP", "color": color_palette[0], "linestyle": "-", "marker":"o"},
     "PbP.Hybrid": {"label": "PbP.Hybrid", "color": "#08306b", "linestyle": "--", "marker":"^"},
+    "PbP.Hybrid.k5": {"label": "PbP.Hybrid", "color": "#08306b", "linestyle": "--", "marker":"^"},
     "PbP.MinObs": {"label": "PbP.MinObs", "color": color_palette[7], "linestyle": "--", "marker":"x"},
     "PbP":  {"label": "PbP", "color": color_palette[0], "linestyle": "-", "marker":"o"},
     "PbP.Reg":  {"label": "PbP.Reg", "color": color_palette[0], "linestyle": "--", "marker":"x"},

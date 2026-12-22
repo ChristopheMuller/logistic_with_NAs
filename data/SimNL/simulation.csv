@@ -2633,3 +2633,63 @@
 "SimC_rep9_n115000_d5_corr95_NA25","PbP.Hybrid", 5000,,"SimC_rep9_n115000_d5_corr95_NA25_PbP.Hybrid_5000",0.047,0.040,2026-12-07 18:25:59
 "SimC_rep9_n115000_d5_corr95_NA25","PbP.Hybrid",10000,,"SimC_rep9_n115000_d5_corr95_NA25_PbP.Hybrid_10000",0.142,0.038,2026-12-07 18:25:59
 "SimC_rep9_n115000_d5_corr95_NA25","PbP.Hybrid",50000,,"SimC_rep9_n115000_d5_corr95_NA25_PbP.Hybrid_50000",0.365,0.036,2026-12-07 18:25:59
+"SimC_rep0_n115000_d5_corr95_NA25","PbP.Hybrid.k5",  100,,"SimC_rep0_n115000_d5_corr95_NA25_PbP.Hybrid.k5_100",0.007,0.010,2026-12-22 11:54:40
+"SimC_rep0_n115000_d5_corr95_NA25","PbP.Hybrid.k5",  500,,"SimC_rep0_n115000_d5_corr95_NA25_PbP.Hybrid.k5_500",0.010,0.033,2026-12-22 11:54:40
+"SimC_rep0_n115000_d5_corr95_NA25","PbP.Hybrid.k5", 1000,,"SimC_rep0_n115000_d5_corr95_NA25_PbP.Hybrid.k5_1000",0.021,0.032,2026-12-22 11:54:40
+"SimC_rep0_n115000_d5_corr95_NA25","PbP.Hybrid.k5", 5000,,"SimC_rep0_n115000_d5_corr95_NA25_PbP.Hybrid.k5_5000",0.044,0.039,2026-12-22 11:54:41
+"SimC_rep0_n115000_d5_corr95_NA25","PbP.Hybrid.k5",10000,,"SimC_rep0_n115000_d5_corr95_NA25_PbP.Hybrid.k5_10000",0.081,0.039,2026-12-22 11:54:41
+"SimC_rep0_n115000_d5_corr95_NA25","PbP.Hybrid.k5",50000,,"SimC_rep0_n115000_d5_corr95_NA25_PbP.Hybrid.k5_50000",0.342,0.038,2026-12-22 11:54:41
+"SimC_rep1_n115000_d5_corr95_NA25","PbP.Hybrid.k5",  100,,"SimC_rep1_n115000_d5_corr95_NA25_PbP.Hybrid.k5_100",0.003,0.005,2026-12-22 11:54:42
+"SimC_rep1_n115000_d5_corr95_NA25","PbP.Hybrid.k5",  500,,"SimC_rep1_n115000_d5_corr95_NA25_PbP.Hybrid.k5_500",0.009,0.035,2026-12-22 11:54:42
+"SimC_rep1_n115000_d5_corr95_NA25","PbP.Hybrid.k5", 1000,,"SimC_rep1_n115000_d5_corr95_NA25_PbP.Hybrid.k5_1000",0.017,0.033,2026-12-22 11:54:42
+"SimC_rep1_n115000_d5_corr95_NA25","PbP.Hybrid.k5", 5000,,"SimC_rep1_n115000_d5_corr95_NA25_PbP.Hybrid.k5_5000",0.039,0.038,2026-12-22 11:54:42
+"SimC_rep1_n115000_d5_corr95_NA25","PbP.Hybrid.k5",10000,,"SimC_rep1_n115000_d5_corr95_NA25_PbP.Hybrid.k5_10000",0.061,0.109,2026-12-22 11:54:42
+"SimC_rep1_n115000_d5_corr95_NA25","PbP.Hybrid.k5",50000,,"SimC_rep1_n115000_d5_corr95_NA25_PbP.Hybrid.k5_50000",0.348,0.036,2026-12-22 11:54:43
+"SimC_rep2_n115000_d5_corr95_NA25","PbP.Hybrid.k5",  100,,"SimC_rep2_n115000_d5_corr95_NA25_PbP.Hybrid.k5_100",0.004,0.002,2026-12-22 11:54:43
+"SimC_rep2_n115000_d5_corr95_NA25","PbP.Hybrid.k5",  500,,"SimC_rep2_n115000_d5_corr95_NA25_PbP.Hybrid.k5_500",0.010,0.031,2026-12-22 11:54:43
+"SimC_rep2_n115000_d5_corr95_NA25","PbP.Hybrid.k5", 1000,,"SimC_rep2_n115000_d5_corr95_NA25_PbP.Hybrid.k5_1000",0.020,0.032,2026-12-22 11:54:43
+"SimC_rep2_n115000_d5_corr95_NA25","PbP.Hybrid.k5", 5000,,"SimC_rep2_n115000_d5_corr95_NA25_PbP.Hybrid.k5_5000",0.043,0.035,2026-12-22 11:54:44
+"SimC_rep2_n115000_d5_corr95_NA25","PbP.Hybrid.k5",10000,,"SimC_rep2_n115000_d5_corr95_NA25_PbP.Hybrid.k5_10000",0.065,0.039,2026-12-22 11:54:44
+"SimC_rep2_n115000_d5_corr95_NA25","PbP.Hybrid.k5",50000,,"SimC_rep2_n115000_d5_corr95_NA25_PbP.Hybrid.k5_50000",0.243,0.035,2026-12-22 11:54:44
+"SimC_rep3_n115000_d5_corr95_NA25","PbP.Hybrid.k5",  100,,"SimC_rep3_n115000_d5_corr95_NA25_PbP.Hybrid.k5_100",0.004,0.004,2026-12-22 11:54:45
+"SimC_rep3_n115000_d5_corr95_NA25","PbP.Hybrid.k5",  500,,"SimC_rep3_n115000_d5_corr95_NA25_PbP.Hybrid.k5_500",0.013,0.031,2026-12-22 11:54:45
+"SimC_rep3_n115000_d5_corr95_NA25","PbP.Hybrid.k5", 1000,,"SimC_rep3_n115000_d5_corr95_NA25_PbP.Hybrid.k5_1000",0.017,0.115,2026-12-22 11:54:45
+"SimC_rep3_n115000_d5_corr95_NA25","PbP.Hybrid.k5", 5000,,"SimC_rep3_n115000_d5_corr95_NA25_PbP.Hybrid.k5_5000",0.039,0.035,2026-12-22 11:54:45
+"SimC_rep3_n115000_d5_corr95_NA25","PbP.Hybrid.k5",10000,,"SimC_rep3_n115000_d5_corr95_NA25_PbP.Hybrid.k5_10000",0.063,0.036,2026-12-22 11:54:45
+"SimC_rep3_n115000_d5_corr95_NA25","PbP.Hybrid.k5",50000,,"SimC_rep3_n115000_d5_corr95_NA25_PbP.Hybrid.k5_50000",0.334,0.036,2026-12-22 11:54:46
+"SimC_rep4_n115000_d5_corr95_NA25","PbP.Hybrid.k5",  100,,"SimC_rep4_n115000_d5_corr95_NA25_PbP.Hybrid.k5_100",0.004,0.003,2026-12-22 11:54:46
+"SimC_rep4_n115000_d5_corr95_NA25","PbP.Hybrid.k5",  500,,"SimC_rep4_n115000_d5_corr95_NA25_PbP.Hybrid.k5_500",0.010,0.031,2026-12-22 11:54:46
+"SimC_rep4_n115000_d5_corr95_NA25","PbP.Hybrid.k5", 1000,,"SimC_rep4_n115000_d5_corr95_NA25_PbP.Hybrid.k5_1000",0.017,0.037,2026-12-22 11:54:47
+"SimC_rep4_n115000_d5_corr95_NA25","PbP.Hybrid.k5", 5000,,"SimC_rep4_n115000_d5_corr95_NA25_PbP.Hybrid.k5_5000",0.115,0.035,2026-12-22 11:54:47
+"SimC_rep4_n115000_d5_corr95_NA25","PbP.Hybrid.k5",10000,,"SimC_rep4_n115000_d5_corr95_NA25_PbP.Hybrid.k5_10000",0.064,0.035,2026-12-22 11:54:47
+"SimC_rep4_n115000_d5_corr95_NA25","PbP.Hybrid.k5",50000,,"SimC_rep4_n115000_d5_corr95_NA25_PbP.Hybrid.k5_50000",0.262,0.037,2026-12-22 11:54:47
+"SimC_rep5_n115000_d5_corr95_NA25","PbP.Hybrid.k5",  100,,"SimC_rep5_n115000_d5_corr95_NA25_PbP.Hybrid.k5_100",0.004,0.002,2026-12-22 11:54:48
+"SimC_rep5_n115000_d5_corr95_NA25","PbP.Hybrid.k5",  500,,"SimC_rep5_n115000_d5_corr95_NA25_PbP.Hybrid.k5_500",0.010,0.031,2026-12-22 11:54:48
+"SimC_rep5_n115000_d5_corr95_NA25","PbP.Hybrid.k5", 1000,,"SimC_rep5_n115000_d5_corr95_NA25_PbP.Hybrid.k5_1000",0.016,0.036,2026-12-22 11:54:48
+"SimC_rep5_n115000_d5_corr95_NA25","PbP.Hybrid.k5", 5000,,"SimC_rep5_n115000_d5_corr95_NA25_PbP.Hybrid.k5_5000",0.042,0.039,2026-12-22 11:54:48
+"SimC_rep5_n115000_d5_corr95_NA25","PbP.Hybrid.k5",10000,,"SimC_rep5_n115000_d5_corr95_NA25_PbP.Hybrid.k5_10000",0.077,0.036,2026-12-22 11:54:48
+"SimC_rep5_n115000_d5_corr95_NA25","PbP.Hybrid.k5",50000,,"SimC_rep5_n115000_d5_corr95_NA25_PbP.Hybrid.k5_50000",0.331,0.035,2026-12-22 11:54:49
+"SimC_rep6_n115000_d5_corr95_NA25","PbP.Hybrid.k5",  100,,"SimC_rep6_n115000_d5_corr95_NA25_PbP.Hybrid.k5_100",0.004,0.002,2026-12-22 11:54:49
+"SimC_rep6_n115000_d5_corr95_NA25","PbP.Hybrid.k5",  500,,"SimC_rep6_n115000_d5_corr95_NA25_PbP.Hybrid.k5_500",0.011,0.032,2026-12-22 11:54:49
+"SimC_rep6_n115000_d5_corr95_NA25","PbP.Hybrid.k5", 1000,,"SimC_rep6_n115000_d5_corr95_NA25_PbP.Hybrid.k5_1000",0.021,0.033,2026-12-22 11:54:50
+"SimC_rep6_n115000_d5_corr95_NA25","PbP.Hybrid.k5", 5000,,"SimC_rep6_n115000_d5_corr95_NA25_PbP.Hybrid.k5_5000",0.043,0.036,2026-12-22 11:54:50
+"SimC_rep6_n115000_d5_corr95_NA25","PbP.Hybrid.k5",10000,,"SimC_rep6_n115000_d5_corr95_NA25_PbP.Hybrid.k5_10000",0.064,0.040,2026-12-22 11:54:50
+"SimC_rep6_n115000_d5_corr95_NA25","PbP.Hybrid.k5",50000,,"SimC_rep6_n115000_d5_corr95_NA25_PbP.Hybrid.k5_50000",0.318,0.036,2026-12-22 11:54:50
+"SimC_rep7_n115000_d5_corr95_NA25","PbP.Hybrid.k5",  100,,"SimC_rep7_n115000_d5_corr95_NA25_PbP.Hybrid.k5_100",0.003,0.005,2026-12-22 11:54:51
+"SimC_rep7_n115000_d5_corr95_NA25","PbP.Hybrid.k5",  500,,"SimC_rep7_n115000_d5_corr95_NA25_PbP.Hybrid.k5_500",0.014,0.030,2026-12-22 11:54:51
+"SimC_rep7_n115000_d5_corr95_NA25","PbP.Hybrid.k5", 1000,,"SimC_rep7_n115000_d5_corr95_NA25_PbP.Hybrid.k5_1000",0.018,0.119,2026-12-22 11:54:51
+"SimC_rep7_n115000_d5_corr95_NA25","PbP.Hybrid.k5", 5000,,"SimC_rep7_n115000_d5_corr95_NA25_PbP.Hybrid.k5_5000",0.039,0.036,2026-12-22 11:54:51
+"SimC_rep7_n115000_d5_corr95_NA25","PbP.Hybrid.k5",10000,,"SimC_rep7_n115000_d5_corr95_NA25_PbP.Hybrid.k5_10000",0.063,0.035,2026-12-22 11:54:52
+"SimC_rep7_n115000_d5_corr95_NA25","PbP.Hybrid.k5",50000,,"SimC_rep7_n115000_d5_corr95_NA25_PbP.Hybrid.k5_50000",0.253,0.036,2026-12-22 11:54:52
+"SimC_rep8_n115000_d5_corr95_NA25","PbP.Hybrid.k5",  100,,"SimC_rep8_n115000_d5_corr95_NA25_PbP.Hybrid.k5_100",0.003,0.002,2026-12-22 11:54:52
+"SimC_rep8_n115000_d5_corr95_NA25","PbP.Hybrid.k5",  500,,"SimC_rep8_n115000_d5_corr95_NA25_PbP.Hybrid.k5_500",0.010,0.034,2026-12-22 11:54:52
+"SimC_rep8_n115000_d5_corr95_NA25","PbP.Hybrid.k5", 1000,,"SimC_rep8_n115000_d5_corr95_NA25_PbP.Hybrid.k5_1000",0.017,0.047,2026-12-22 11:54:53
+"SimC_rep8_n115000_d5_corr95_NA25","PbP.Hybrid.k5", 5000,,"SimC_rep8_n115000_d5_corr95_NA25_PbP.Hybrid.k5_5000",0.045,0.039,2026-12-22 11:54:53
+"SimC_rep8_n115000_d5_corr95_NA25","PbP.Hybrid.k5",10000,,"SimC_rep8_n115000_d5_corr95_NA25_PbP.Hybrid.k5_10000",0.068,0.040,2026-12-22 11:54:53
+"SimC_rep8_n115000_d5_corr95_NA25","PbP.Hybrid.k5",50000,,"SimC_rep8_n115000_d5_corr95_NA25_PbP.Hybrid.k5_50000",0.330,0.038,2026-12-22 11:54:53
+"SimC_rep9_n115000_d5_corr95_NA25","PbP.Hybrid.k5",  100,,"SimC_rep9_n115000_d5_corr95_NA25_PbP.Hybrid.k5_100",0.003,0.003,2026-12-22 11:54:54
+"SimC_rep9_n115000_d5_corr95_NA25","PbP.Hybrid.k5",  500,,"SimC_rep9_n115000_d5_corr95_NA25_PbP.Hybrid.k5_500",0.010,0.034,2026-12-22 11:54:54
+"SimC_rep9_n115000_d5_corr95_NA25","PbP.Hybrid.k5", 1000,,"SimC_rep9_n115000_d5_corr95_NA25_PbP.Hybrid.k5_1000",0.016,0.110,2026-12-22 11:54:54
+"SimC_rep9_n115000_d5_corr95_NA25","PbP.Hybrid.k5", 5000,,"SimC_rep9_n115000_d5_corr95_NA25_PbP.Hybrid.k5_5000",0.041,0.035,2026-12-22 11:54:54
+"SimC_rep9_n115000_d5_corr95_NA25","PbP.Hybrid.k5",10000,,"SimC_rep9_n115000_d5_corr95_NA25_PbP.Hybrid.k5_10000",0.063,0.035,2026-12-22 11:54:55
+"SimC_rep9_n115000_d5_corr95_NA25","PbP.Hybrid.k5",50000,,"SimC_rep9_n115000_d5_corr95_NA25_PbP.Hybrid.k5_50000",0.257,0.040,2026-12-22 11:54:55
