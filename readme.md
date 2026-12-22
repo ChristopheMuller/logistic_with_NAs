@@ -21,7 +21,8 @@ The repository combines R and Python to evaluate Pattern-by-Pattern logistic reg
 ├── 1_Sim*_generate_data.py             # Synthetic data generation & Bayes probabilities (5 scenarios)
 ├── 2_train_methods.py                  # Python synthetic training runner
 ├── 3_train_methods_in_R.R              # R synthetic training runner (takes a config file from configs/)
-├── run_synthetic_hybrid.R              # Append-only runner for PbP.Hybrid across synthetic scenarios
+├── run_synthetic_hybrid.R              # Append-only runner for PbP.Hybrid / PbP.Hybrid.k<k> across synthetic scenarios
+├── run_synthetic_hybrid_k_grid.R       # Synthetic k-sensitivity grid runner across all 5 scenarios
 ├── 4_adjust_results.py                 # Merge simulation outputs with setup metadata
 ├── 5_param_estimation_scores.py        # Compute beta MSE / angular error and timing summaries
 ├── 6A_build_score_matrix.py            # Compile aggregate prediction scores into score_matrix.csv
@@ -41,6 +42,7 @@ The repository combines R and Python to evaluate Pattern-by-Pattern logistic reg
 │
 └── tables_and_figures/
     ├── generate_synthetic_figures.py   # All 10 synthetic PDFs (Figs. 2, 3, 6–10, 12–14)
+    ├── hybrid_k_sensitivity_synthetic.py # Synthetic PbP.Hybrid k-sensitivity plots (pooled & by n)
     ├── generate_summary_tables.R       # LaTeX rows for Appendix Tables 2–5 (all 4 metrics)
     ├── table_running_time.R            # LaTeX runtime table for SimMCAR (Table 1)
     ├── figure_nonlinear_features.py    # Non-linear covariate distribution plot (SimNL)
@@ -99,16 +101,19 @@ Outputs are written to `tables_and_figures/real_datasets/` (`.pdf` and `.png` fi
 ### Synthetic Summary Tables (Table 1 and Appendix Tables 2–5)
 
 ```sh
-Rscript --vanilla tables_and_figures/generate_summary_tables.R
+Rscript --vanilla tables_and_figures/generate_summary_tables.R --hybrid-method=PbP.Hybrid.k5
 Rscript --vanilla tables_and_figures/table_running_time.R
 ```
 
-### Synthetic Figures (Figures 2, 3, 6–10, 12–14, and Non-Linear Covariates)
+### Synthetic Figures (Figures 2, 3, 6–10, 12–14, Synthetic $k$-Sensitivity, and Non-Linear Covariates)
 
 ```sh
-python tables_and_figures/generate_synthetic_figures.py
+python tables_and_figures/generate_synthetic_figures.py --hybrid-method PbP.Hybrid.k5
+python tables_and_figures/hybrid_k_sensitivity_synthetic.py
 python tables_and_figures/figure_nonlinear_features.py
 ```
+
+Pass `--hybrid-method PbP.Hybrid` (or `--hybrid-method=PbP.Hybrid` in R) to filter back to the $k = 3$ synthetic runs.
 
 > **Note:** Aggregate figures (Figs. 2, 3, 6, 8, 9, 13, 14) read directly from `data/Sim*/score_matrix.csv`. The three per-pattern figures (Figs. 7, 10, 12) additionally read raw prediction archives (`data/Sim*/{test_data,bayes_data,pred_data}/*.npz`), which are gitignored due to size and are produced when running the synthetic pipeline below.
 
