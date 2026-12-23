@@ -16,6 +16,8 @@ option <- function(name, default) {
 }
 
 hybrid_method <- option("hybrid-method", "PbP.Hybrid.k5")
+out_dir <- option("out-dir", file.path("tables_and_figures", "tables"))
+dir.create(out_dir, recursive = TRUE, showWarnings = FALSE)
 
 sims <- c("SimMCAR", "SimMAR", "SimMNAR", "SimNL", "SimNLMNAR")
 sim_names <- c("MCAR", "MAR", "MNAR", "NL", "NLMNAR")
@@ -23,10 +25,10 @@ train_sizes <- c(100, 50000)
 
 methods_map <- c(
   "PbP.Fixed" = "PbP",
-  setNames("PbP.Hybrid", hybrid_method),
   "SAEM.NoReg" = "SAEM",
   "Mean.IMP" = "Mean.IMP",
   "Mean.IMP.M" = "Mean.IMP.M",
+  setNames("PbP.Hybrid", hybrid_method),
   "MICE.1.IMP" = "MICE.1.IMP",
   "MICE.1.Y.IMP" = "MICE.1.Y.IMP",
   "MICE.1.Y.M.IMP.M" = "MICE.1.Y.M.IMP.M",
@@ -54,7 +56,7 @@ methods_map_mse <- c(
   "MICE.RF.10.Y.M.IMP.M" = "MICE.RF.10.Y.M.IMP.M"
 )
 
-build_table <- function(metric_name, bayes_diff, digits_vec, m_map = methods_map, cap_over_1000 = FALSE) {
+build_rows <- function(metric_name, bayes_diff, digits_vec, m_map = methods_map, cap_over_1000 = FALSE) {
   all_rows <- list()
   for (i in seq_along(sims)) {
     fp <- file.path("data", sims[i], "score_matrix.csv")
@@ -143,14 +145,74 @@ build_table <- function(metric_name, bayes_diff, digits_vec, m_map = methods_map
   apply(df_out, 1L, function(r) paste0(paste(r, collapse = " & "), " \\\\"))
 }
 
-cat("=== TABLE 2: misclassification ===\n")
-cat(paste(build_table("misclassification", TRUE, c(2, 2, 2, 2, 2, 2, 3, 3, 3, 3, 3, 1)), collapse = "\n"), "\n\n")
+wrap_latex_table <- function(rows, caption_text, label_text) {
+  c(
+    "\\begin{table}[h!]",
+    "\\centering",
+    "\\scriptsize",
+    paste0("\\caption{", caption_text, "}"),
+    "\\begin{tabular}{l ccccc c ccccc c}",
+    "\\toprule",
+    "\\multirow{2}{*}{Methods}",
+    "& \\multicolumn{6}{c}{Low sample size ($N=100$)} & \\multicolumn{6}{c}{High sample size ($N=50,000$)} \\\\",
+    "\\cmidrule(lr){2-7} \\cmidrule(lr){8-13}",
+    "& \\shortstack{GPMM\\\\MCAR} & \\shortstack{GPMM\\\\MAR} & \\shortstack{GPMM\\\\MNAR} & \\shortstack{NL\\\\MCAR} & \\shortstack{NL\\\\MNAR} & Time & \\shortstack{GPMM\\\\MCAR} & \\shortstack{GPMM\\\\MAR} & \\shortstack{GPMM\\\\MNAR} & \\shortstack{NL\\\\MCAR} & \\shortstack{NL\\\\MNAR} & Time \\\\",
+    "\\midrule",
+    rows,
+    "\\bottomrule",
+    "\\end{tabular}",
+    paste0("\\label{", label_text, "}"),
+    "\\end{table}"
+  )
+}
 
-cat("=== TABLE 3: mae_bayes ===\n")
-cat(paste(build_table("mae_bayes", FALSE, c(2, 2, 1, 2, 1, 2, 2, 3, 2, 2, 2, 1)), collapse = "\n"), "\n\n")
+specs <- list(
+  list(
+    file = "misclassification_summary.tex",
+    metric = "misclassification",
+    bayes_diff = TRUE,
+    digits = c(2, 2, 2, 2, 2, 2, 3, 3, 3, 3, 3, 1),
+    m_map = methods_map,
+    cap_over_1000 = FALSE,
+    caption = "Average misclassification rates and training times for selected methods across five simulations. Scores within one standard deviation of the best (minimum) mean are in \\textbf{bold}, and those within two standard deviations are \\underline{underlined}.",
+    label = "tab:misclassification_summary"
+  ),
+  list(
+    file = "mae_bayes_summary.tex",
+    metric = "mae_bayes",
+    bayes_diff = FALSE,
+    digits = c(2, 2, 1, 2, 1, 2, 2, 3, 2, 2, 2, 1),
+    m_map = methods_map,
+    cap_over_1000 = FALSE,
+    caption = "Average probability estimation MAEs and training times for selected methods across five simulations. Scores within one standard deviation of the best (minimum) mean are in \\textbf{bold}, and those within two standard deviations are \\underline{underlined}.",
+    label = "tab:mae_bayes_summary"
+  ),
+  list(
+    file = "calibration_summary.tex",
+    metric = "calibration",
+    bayes_diff = TRUE,
+    digits = c(3, 3, 3, 3, 3, 2, 3, 3, 3, 3, 3, 1),
+    m_map = methods_map,
+    cap_over_1000 = FALSE,
+    caption = "Average calibration scores and training times for selected methods across five simulations. Scores within one standard deviation of the best (minimum) mean are in \\textbf{bold}, and those within two standard deviations are \\underline{underlined}.",
+    label = "tab:calibration_summary"
+  ),
+  list(
+    file = "mse_error_summary.tex",
+    metric = "mse_error",
+    bayes_diff = FALSE,
+    digits = c(2, 2, 2, 2, 2, 3, 3, 3, 2, 3, 2, 1),
+    m_map = methods_map_mse,
+    cap_over_1000 = TRUE,
+    caption = "Average MSEs from $\\beta^\\star$ and training times for selected methods across five simulations. Scores within one standard deviation of the best (minimum) mean are in \\textbf{bold}, and those within two standard deviations are \\underline{underlined}.",
+    label = "tab:mse_error_summary"
+  )
+)
 
-cat("=== TABLE 4: calibration ===\n")
-cat(paste(build_table("calibration", TRUE, c(3, 3, 3, 3, 3, 2, 3, 3, 3, 3, 3, 1)), collapse = "\n"), "\n\n")
-
-cat("=== TABLE 5: mse_error ===\n")
-cat(paste(build_table("mse_error", FALSE, c(2, 2, 2, 2, 2, 3, 3, 3, 2, 3, 2, 1), methods_map_mse, TRUE), collapse = "\n"), "\n")
+for (sp in specs) {
+  rows <- build_rows(sp$metric, sp$bayes_diff, sp$digits, sp$m_map, sp$cap_over_1000)
+  tex_lines <- wrap_latex_table(rows, sp$caption, sp$label)
+  out_path <- file.path(out_dir, sp$file)
+  writeLines(tex_lines, out_path)
+  cat(sprintf("Wrote %s\n", out_path))
+}
