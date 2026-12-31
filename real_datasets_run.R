@@ -9,7 +9,7 @@ parse_cli_args <- function(args) {
     methods = "all",
     folds = 15L,
     workers = max(1L, min(8L, parallel::detectCores() - 2L)),
-    k = 3,
+    k = 5,
     out = "real_datasets_results",
     overwrite = FALSE,
     aggregate_only = FALSE

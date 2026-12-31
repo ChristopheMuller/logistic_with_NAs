@@ -46,10 +46,10 @@ The repository combines R and Python to evaluate Pattern-by-Pattern logistic reg
     ├── generate_summary_tables.R       # LaTeX rows for Appendix Tables 2–5 (all 4 metrics)
     ├── table_running_time.R            # LaTeX runtime table for SimMCAR (Table 1)
     ├── figure_nonlinear_features.py    # Non-linear covariate distribution plot (SimNL)
-    ├── generate_figure4.py             # Figure 4 (Hybrid vs. Mean.IMP across k and N/M)
-    ├── generate_figure5.py             # Figure 5 (method ranks & PbP/Hybrid/Mean comparisons)
-    ├── generate_appendix_real_data.py  # Appendix Figure 15 (35 per-dataset metric panels)
-    └── real_datasets/                  # Summary CSVs backing Figures 4 and 5
+    ├── hybrid_k_sensitivity_real.py    # Real-data PbP.Hybrid k-sensitivity plots across k and N/M
+    ├── real_data_ranks_and_hybrid.py   # Real-data method ranks & PbP/Hybrid/Mean comparisons
+    ├── generate_appendix_real_data.py  # Appendix per-dataset metric panels (35 datasets)
+    └── real_datasets/                  # Summary CSVs backing the real-dataset figures
 ```
 
 ---
@@ -85,18 +85,18 @@ renv::restore()
 
 All summary CSVs required for the real-dataset figures and synthetic tables are committed under `real_datasets_results/` and `data/Sim*/`.
 
-### Real-Dataset Figures (Figures 4, 5, and Appendix Figure 15)
+### Real-Dataset Figures
 
 ```sh
-python tables_and_figures/generate_figure4.py
-python tables_and_figures/generate_figure5.py
+python tables_and_figures/hybrid_k_sensitivity_real.py
+python tables_and_figures/real_data_ranks_and_hybrid.py
 python tables_and_figures/generate_appendix_real_data.py
 ```
 
 Outputs are written to `tables_and_figures/real_datasets/` (`.pdf` and `.png` files are gitignored; summary CSVs are tracked).
 
-- `generate_figure4.py` defaults to `--split N_per_pat` (median split on observations per pattern $N/M = 76$, highlighting $k = 3$); `--split N` and `--split 2x2` are also supported.
-- `generate_figure5.py` computes within-dataset ROC-AUC and Brier ranks across all 35 datasets and the well-supported subset ($N/M \ge 76$), plus direct `PbP` / `PbP.Hybrid` / `Mean.IMP` comparisons.
+- `hybrid_k_sensitivity_real.py` defaults to `--split N_per_pat` (median split on observations per pattern $N/M = 76$, highlighting $k = 5$); `--split N` and `--split 2x2` are also supported.
+- `real_data_ranks_and_hybrid.py` computes within-dataset ROC-AUC and Brier ranks across all 35 datasets and the well-supported subset ($N/M \ge 76$), plus direct `PbP` / `PbP.Hybrid` / `Mean.IMP` comparisons.
 
 ### Synthetic Summary Tables (Table 1 and Appendix Tables 2–5)
 

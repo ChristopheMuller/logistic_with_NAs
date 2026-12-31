@@ -18,7 +18,7 @@ def parse_args():
     parser.add_argument("--split", choices=["N_per_pat", "N", "2x2"], default="N_per_pat")
     parser.add_argument("--n-cutoff", type=int, default=700)
     parser.add_argument("--pat-cutoff", type=int, default=5)
-    parser.add_argument("--k-highlight", type=float, default=3.0)
+    parser.add_argument("--k-highlight", type=float, default=5.0)
     parser.add_argument("--out-name", default="")
     return parser.parse_args()
 
@@ -83,7 +83,7 @@ def main():
             ("Sparse patterns", f"N/M < {med_np:.0f}", ds_k["N_per_pat"] < med_np),
             ("Well-supported patterns", f"N/M \\geq {med_np:.0f}", ds_k["N_per_pat"] >= med_np),
         ]
-        default_name = "figure4_hybrid_by_N_per_pat"
+        default_name = "hybrid_k_sensitivity_real_by_N_per_pat"
     elif args.split == "N":
         nc = args.n_cutoff
         subgroups = [
@@ -91,7 +91,7 @@ def main():
             ("Small sample size", f"N < {nc}", ds_k["N"] < nc),
             ("Large sample size", f"N \\geq {nc}", ds_k["N"] >= nc),
         ]
-        default_name = "figure4_hybrid_by_N"
+        default_name = "hybrid_k_sensitivity_real_by_N"
     else:
         nc = args.n_cutoff
         pc = args.pat_cutoff
@@ -101,7 +101,7 @@ def main():
             (f"Large $N \\geq {nc}$\nFew patterns", f"\\leq {pc}", (ds_k["N"] >= nc) & (ds_k["n_patterns"] <= pc)),
             (f"Large $N \\geq {nc}$\nMany patterns", f"> {pc}", (ds_k["N"] >= nc) & (ds_k["n_patterns"] > pc)),
         ]
-        default_name = "figure4_hybrid_subgroups"
+        default_name = "hybrid_k_sensitivity_real_subgroups"
 
     out_stem = args.out_name if args.out_name else default_name
     summaries = []

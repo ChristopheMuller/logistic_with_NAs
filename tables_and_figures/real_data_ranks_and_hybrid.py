@@ -63,7 +63,7 @@ def parse_args():
     parser.add_argument("--out-dir", type=Path, default=Path("tables_and_figures/real_datasets"))
     parser.add_argument("--c-mode", choices=["pbp_vs_mean", "hyb_vs_pbp"], default="pbp_vs_mean")
     parser.add_argument("--d-panel", choices=["brier_nm", "auc_nm"], default="auc_nm")
-    parser.add_argument("--out-name", default="figure5_rank_and_hybrid")
+    parser.add_argument("--out-name", default="real_data_ranks_and_hybrid")
     return parser.parse_args()
 
 
@@ -89,12 +89,12 @@ def main():
     avg_hi = scores[scores["WellSupported"]].groupby("Method")[["Rank_AUC", "Rank_Brier"]].mean()
     order = avg_all.mean(axis=1).sort_values(kind="stable").index.tolist()
 
-    scores.to_csv(args.out_dir / "figure5_dataset_ranks.csv", index=False)
+    scores.to_csv(args.out_dir / "real_data_dataset_ranks.csv", index=False)
     rank_tbl = avg_all.loc[order].copy()
     rank_tbl.columns = ["All_AUC", "All_Brier"]
     rank_tbl["HighNM_AUC"] = avg_hi.loc[order, "Rank_AUC"]
     rank_tbl["HighNM_Brier"] = avg_hi.loc[order, "Rank_Brier"]
-    rank_tbl.to_csv(args.out_dir / "figure5_average_ranks.csv")
+    rank_tbl.to_csv(args.out_dir / "real_data_average_ranks.csv")
 
     piv_auc = scores.pivot(index="Dataset", columns="Method", values="AUC")
     piv_brier = scores.pivot(index="Dataset", columns="Method", values="Brier")
@@ -105,7 +105,7 @@ def main():
     comp["dAUC_Hyb_vs_PbP"] = piv_auc.loc[comp["Dataset"], "PbP.Hybrid"].to_numpy() - piv_auc.loc[comp["Dataset"], "PbP"].to_numpy()
     comp["dBrier_PbP"] = piv_brier.loc[comp["Dataset"], "PbP"].to_numpy() - piv_brier.loc[comp["Dataset"], "Mean.IMP"].to_numpy()
     comp["dBrier_Hyb"] = piv_brier.loc[comp["Dataset"], "PbP.Hybrid"].to_numpy() - piv_brier.loc[comp["Dataset"], "Mean.IMP"].to_numpy()
-    comp.to_csv(args.out_dir / "figure5_comparison_data.csv", index=False)
+    comp.to_csv(args.out_dir / "real_data_hybrid_comparison.csv", index=False)
 
     plt.rcdefaults()
     plt.rcParams.update({
@@ -287,9 +287,9 @@ def main():
 
         annotate_c = {
             "pedestrian": (-38, -12),
-            "soybean": (-38, 6),
+            "soybean": (-16, 10),
             "tbc": (6, -3),
-            "cjs": (-20, 6),
+            "cjs": (-22, 4),
             "labor": (6, 8),
             "colic": (2, -13),
         }
