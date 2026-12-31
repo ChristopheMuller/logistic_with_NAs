@@ -343,6 +343,7 @@ def main():
 
     plot_selected_single("SimMCAR", selected_mcar, [0.07, 0.23, 0.0175, 0.5], 0, hybrid_method, out_suffix)
     plot_selected_single("SimMNAR", selected_mnar, [0.10, 0.20, 0.007, 0.65], 2, hybrid_method, out_suffix)
+    plot_selected_single("SimNL", selected_mcar, [0.10, 0.20, 0.022, 0.80], 2, hybrid_method, out_suffix)
 
     plot_all_grid("SimMCAR", selected_mcar, [0.07, 0.25, 0.0175, 0.5], hybrid_method, out_suffix)
     plot_all_grid("SimMAR", selected_mcar, [0.030, 0.11, 0.008, 0.35], hybrid_method, out_suffix)
